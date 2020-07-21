@@ -46,7 +46,58 @@ Before | After
 -------|-------
 ![HDRPFIx](https://user-images.githubusercontent.com/65366947/88025760-9ee1a480-cae9-11ea-994f-78d83eb83f00.png) | ![HDRPFixed](https://user-images.githubusercontent.com/65366947/88025812-bae54600-cae9-11ea-820c-c405026998bc.png)
 
+Our map should no longer be invisible in the editor. 
 
+# Fix Lighting
+
+The final and most important step we'll be covering is going to be fixing the lighting in our project. If you were to compile and load your map now, you'd have a grey stone looking map. This is due to the realtime GI we used in 2018 no longer being supported in 2019. A quick before continuing:
+
+> If you have not set up *any* lighting for your map at this point, you should. I cannot comment on the success of this process if you have zero lighting properly set up on your map. Please refer to the wiki guide on [lighting] if you are new to this topic.
+
+One thing that needs an initial manual fix is the Scene Settings Volume. Some of the features we used in 2018 are no longer supported, some stuff has been moved, etc.
+
+Select your game object you are using for Scene Settings
+
+![scenesettings](https://user-images.githubusercontent.com/65366947/88025728-8c676b00-cae9-11ea-819c-8543ec126121.png)
+
+Remove the missing script references and the static light baking script
+
+![scripts](https://user-images.githubusercontent.com/65366947/88025734-8ffaf200-cae9-11ea-9d45-e5122e6f762a.png)
+
+Next we need to add an `Exposure` override to our volume
+
+> This step will hopefully not be fully necessary for long, Kiwi is currently working on a fix for the map importer, but as of 7/21/20 this step is 100% required
+
+![exposure](https://user-images.githubusercontent.com/65366947/88025741-938e7900-cae9-11ea-8299-1584324487c2.png)
+
+This is a good time to read the editor log and fix any other errors that the Scene Settings object is causing. For instance, Procedural Sky is no longer fully supported, and it is recommended you replace it with a new component override. You can read up on more information on Volumes in 2019 [here.](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.1/manual/Volumes.html)
+
+Now locate your Scene Settings Profile asset by clicking it in the inspector, which will highlight it in your project window.
+
+![SSProfile](https://user-images.githubusercontent.com/65366947/88025750-98532d00-cae9-11ea-9363-a8f6a9c95c3a.png)
+
+Open your lighting tab and drag your Scene Settings Profile to the Profile slot at the top
+> If you do not have a lighting tab you can open it by navigating to `Window > Rendering > Lighting Settings`
+
+![LightingSet](https://user-images.githubusercontent.com/65366947/88025756-9be6b400-cae9-11ea-8238-b1e90b14c0da.png)
+
+After adding the profile you will be able to set the Static Lighting Sky to the type of sky you would like to use for static light baking on your project. 
+
+![StaticLight](https://user-images.githubusercontent.com/65366947/88025831-c173bd80-cae9-11ea-9f45-1d1603ca6733.png)
+
+Now at the bottom of your lighting settings window you can click Generate Lighting. If your lighting is properly set up from your Unity 2018 project, then your map should be fully ready to be played in Skater XL 1.0
+
+
+# FAQ
+
+### Why is my map all grey?
+> You missed a step on the lighting somewhere, follow the steps again to try and find the step you have missed
+
+### My map loads to 100% and then hangs on black screen
+> Add the Exposure component to your Scene Settings Volume
+
+### None of my decals are working
+> Fix currently unknown
 
 
 ### Related Wiki Pages
