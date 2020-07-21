@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/65366947/88029978-87a5b580-caef-11ea-908a-5569585aaeb3.png)
 
+# Welcome
+
 This guide covers the basic steps required to upgrade a SkaterXL map from V3 to be functioning in the release 1.0 build. This guide does not cover any in depth steps that are different in the new version of unity we are now using, please refer to the other wiki pages or [external sources](#external-information-sources) that cover these topics. Check the [related pages](#related-wiki-pages) at the end for more info.
 
 # Getting Started
@@ -116,3 +118,5 @@ Now at the bottom of your lighting settings window you can click Generate Lighti
 [High Definition RP Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/index.html)
 
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
+
+[Back to top](#welcome)
