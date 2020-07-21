@@ -1,0 +1,3 @@
+![Header](https://user-images.githubusercontent.com/65366947/88099316-de42dc00-cb4f-11ea-9063-2159efd7bdb8.png)
+
+This guide will cover the first, and most basic, steps required to create a Skater XL map. For the sake of being beginner friendly, we will not use any 3rd party plugins of any kind, and this guide will be focusing completely on the Unity engine aspects of the process. For modelling guides please check the [modelling guides] sections. As always, you can refer to the related pages at the bottom
