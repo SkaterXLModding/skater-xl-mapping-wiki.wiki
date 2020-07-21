@@ -39,13 +39,20 @@ After Unity has completed its initializing process, you will be greeted with thi
 
 
 # Related Wiki Pages
+
 [Intro to 3D Modelling]
+
 [Dreamteck Splines]
+
 [Bill's Splines]
+
 [Advanced Collider Generation]
 
 # External Information Sources
 [Learning the Unity High Definition RP](https://learn.unity.com/project/high-definition-render-pipeline-tutorials)
+
 [Getting started with HDRP](https://unity.com/how-to/getting-started-high-definition-render-pipeline-hdrp-games)
+
 [High Definition RP Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/index.html)
+
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
