@@ -1,10 +1,10 @@
-![Header](https://user-images.githubusercontent.com/65366947/88099316-de42dc00-cb4f-11ea-9063-2159efd7bdb8.png)
+# ![Header](https://user-images.githubusercontent.com/65366947/88099316-de42dc00-cb4f-11ea-9063-2159efd7bdb8.png)
 
 # Welcome
 
 This guide will cover the first, and most basic, steps required to create a Skater XL map. For the sake of being beginner friendly, we will not use any 3rd party plugins of any kind, and this guide will be focusing completely on the Unity engine aspects of the process. For modelling guides please check the [modelling guides] sections. As always, you can refer to the [related pages](#related-wiki-pages) at the bottom.
 
-# Getting Started
+## Getting Started
 
 Firstly, follow [this link](https://unity3d.com/get-unity/download) to go download Unity Hub. Follow the installation through, this process is fairly simple. It is recommended you make a Unity account and register a personal license in the Hub.
 
@@ -28,15 +28,45 @@ Once you are ready, click `Create`. It will take a few minutes for Unity to set 
 
 ![coffee](https://user-images.githubusercontent.com/65366947/88108419-a5116880-cb5d-11ea-8f86-000a0c5b35bb.jpg)
 
-# Introduction to Unity
+## Introduction to Unity
 
 > In this guide we will not be covering a ton of in depth info related to using the Unity Editor beyond what is immediately pertinent to the SXL introductory process. To learn more please refer to the [related pages](#related-wiki-pages) or other [external sources](#external-information-sources)
 
 After Unity has completed its initializing process, you will be greeted with this screen.
 
-![Startup](https://user-images.githubusercontent.com/65366947/88110259-c1fb6b00-cb60-11ea-9d45-829c81bdba1a.png)
+![Startup](https://user-images.githubusercontent.com/65366947/88111949-b6f60a00-cb63-11ea-9358-7d8e26fec0ba.png)
 
+It's best to not totally close out of the HDRP Wizard, rather, we can grab it by the tab header and relocate it over to our right side panel. If you closed it and want it back, simply go to `Window > Render Pipeline > HD Render Pipeline Wizard` to reopen the window.
 
+![movewizard](https://user-images.githubusercontent.com/65366947/88111965-beb5ae80-cb63-11ea-9bea-7dd718a15a55.png)
+
+> If your window layout looks different, you can go to `Window > Layouts > Revert Factory Settings`
+
+Unity's window layout is very customizable, and you can easily rearrange existing windows, add more windows, close tabs, and more using the `Window` drop down menu, and simply dragging and dropping things at will. Spending a moment to reorganize in a manner that makes sense for your workspace (for instance utilizing multiple monitors) can be a useful step to take before you get started on your project.
+
+We can briefly take a look at some of the default tabs in our Unity editor, and what they do now.
+
+> The `Project` window is essentially our folder navigation. Any assets we add to our project, are stored here for easy access.
+
+![project](https://user-images.githubusercontent.com/65366947/88113178-279e2600-cb66-11ea-9994-5ba8bd275b85.png)
+
+> `Hierarchy is our tree of objects in the current scene
+
+![hierarchy](https://user-images.githubusercontent.com/65366947/88113182-28cf5300-cb66-11ea-9a0b-baf033e0ea53.png)
+
+> The central window is our `Scene` viewer, allowing us to interact with our current scene in real time
+
+![scene](https://user-images.githubusercontent.com/65366947/88113179-2836bc80-cb66-11ea-92ec-72d2fedb1214.png)
+
+> The `Inspector` is where we can see detailed information on the currently selected object
+
+![inspector](https://user-images.githubusercontent.com/65366947/88113177-27058f80-cb66-11ea-8e17-d1fc33d88d73.png)
+
+> The `Tools` panel hosts basic implements that can be used to adjust objects in the scene in 3D space
+
+![tools](https://user-images.githubusercontent.com/65366947/88113180-28cf5300-cb66-11ea-99bd-9594b1c09542.png)
+
+## Setting Up a Scene
 
 # Related Wiki Pages
 
@@ -56,3 +86,6 @@ After Unity has completed its initializing process, you will be greeted with thi
 [High Definition RP Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/index.html)
 
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
+
+
+## [Back to top](#)
