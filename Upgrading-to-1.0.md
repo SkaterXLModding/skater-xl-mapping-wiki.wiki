@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/65366947/88029978-87a5b580-caef-11ea-908a-5569585aaeb3.png)
+# ![topheader](https://user-images.githubusercontent.com/65366947/88029978-87a5b580-caef-11ea-908a-5569585aaeb3.png)
 
 # Welcome
 
@@ -119,4 +119,4 @@ Now at the bottom of your lighting settings window you can click Generate Lighti
 
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
 
-##[Back to top](#welcome)
+## [Back to top](#)
