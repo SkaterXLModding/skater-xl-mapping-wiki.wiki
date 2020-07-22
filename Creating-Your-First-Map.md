@@ -321,10 +321,17 @@ Now that our objects are set to static and a basic `Light Probe Group` is set up
 
 > Feel free to arrange this window in your workspace in a way that you find comfortable
 
-For this basic bake, we will only need to adjust a few settings. There are a lot of values that can be adjusted to tweak how lighting in your map is generated, but with this example we will be focusing on 3. Firstly, if it is not automatically populated, set the `Profile` to the profile that your scene is using. If you don't know what profile that is, select the `Sky and Fog Volume` in the hierarchy, then click on the profile in the inspector. This will highlight the applied profile asset in your project window
+For this basic bake, we will only need to adjust a few settings. There are a lot of values that can be adjusted to tweak how lighting in your map is generated, but with this example we will be focusing on 3. Firstly, if it is not automatically populated, set the `Profile` to the profile that your scene is using by either dragging and dropping from the project window, or click the radio button (small circular button next to the property panel) and selecting it from that window. If you don't know what profile that is, select the `Sky and Fog Volume` in the hierarchy, then click on the profile in the inspector. This will highlight the applied profile asset in your project window
 
+![image](https://user-images.githubusercontent.com/65366947/88220630-11e93900-cc18-11ea-8c76-55e2148b5a29.png)
+
+Set the lighting sky to the appropriate one from the scene settings profile, by default it uses `HDRISky`. Finally, we are going to set the `Lightmap Resolution` from 40 to 1. This is not a necessary step by any means, but it will increase the speed of the bake significantly. This is a useful tip for any time in the future you are performing a very preliminary light bake, just to calculate the general lighting impression without taking a long time.
 
 ![image](https://user-images.githubusercontent.com/65366947/88220392-c3d43580-cc17-11ea-9cc3-c8392b7ea402.png)
+
+Once you have adjusted these settings appropriately, go ahead and click the `Generate Lighting` button in the bottom right. After a moment of Unity running the lighting bake system, your lighting should be fully baked, and at the bottom of your `Lighting Settings` you will see an info panel summarizing your baked lighting info
+
+![image](https://user-images.githubusercontent.com/65366947/88221185-f03c8180-cc18-11ea-94ce-810e875151ce.png)
 
 It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. To learn more about post processing, check out the [Post Processing] wiki page, along with the external sources cited on that page.
 
