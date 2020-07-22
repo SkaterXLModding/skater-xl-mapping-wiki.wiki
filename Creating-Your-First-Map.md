@@ -68,6 +68,12 @@ We can briefly take a look at some of the default tabs in our Unity editor, and 
 
 ## Setting Up a Scene
 
+Now that we are familiar with the basics of the Unity interface, it's time to create the scene we will be working in. Simply go `File > New Scene` to do so
+
+![image](https://user-images.githubusercontent.com/65366947/88115420-eb20f900-cb6a-11ea-90b7-9b6d34b4ebb3.png)
+
+
+
 # Related Wiki Pages
 
 [Intro to 3D Modelling]
