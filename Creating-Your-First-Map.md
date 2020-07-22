@@ -245,7 +245,45 @@ The spline hierarchy should now look like this.  The blue line indicates where t
 
 ![image](https://i.imgur.com/W3oVoQ2.gif)
 
-Now we need to implement the second core component of grinds, the collider. As we do not want this entire surface to trigger a grind (the middle of the ledge should be rideable as a normal surface) we need to give it specific colliders for each edge we want to be a grind.
+Now we need to implement the second core component of grinds, the collider. As we do not want this entire surface to trigger a grind (the middle of the ledge should be rideable as a normal surface) we need to give it specific colliders for each edge we want to be a grind. 
+
+Start by creating a new empty `GameObject` as a child to our ledge
+
+![image](https://user-images.githubusercontent.com/65366947/88206275-dd1eb700-cc02-11ea-8a9b-f142d0114719.png)
+
+> In the example I have renamed a few things such as the ledge, ground, and collider for easier organization. Not required, but recommended
+
+A quick method to easily generate our new collider so that it is effectively aligned with the ledge, is to simply copy the ledge collider and then re-adjust the bounds to be where we want them. To do this, select the ledge in the hierarchy, right click the `Box Collider` component, and select `Copy Component`
+
+![image](https://user-images.githubusercontent.com/65366947/88206659-777efa80-cc03-11ea-8d44-0b07e3b16b31.png)
+
+Then select the grind collider object in the hierarchy, right click the `Transform` component, and select `Paste Component as New`
+
+![image](https://user-images.githubusercontent.com/65366947/88206711-92ea0580-cc03-11ea-98ef-04dad8b5e87c.png)
+
+We can now adjust the bounds of the collider by enabling the `Edit Bounding Volume` toggle on the `Box Collider` component
+
+![image](https://user-images.githubusercontent.com/65366947/88207083-1dcb0000-cc04-11ea-9a32-f2b04c5a88ee.png)
+
+Using the handles that appear with this toggle enabled, simply adjust the bounds of the collider so that it only covers the edge we have set up the grind for
+
+![image](https://user-images.githubusercontent.com/65366947/88207232-5965ca00-cc04-11ea-8c61-6e839429d4fc.png)
+
+Once the collider is in place, go ahead and disable the `Edit Bounding Volume` toggle. Next, select the `Layer` and `Tag` dropdowns in the object inspector and apply `Grindable` for the layer, and `Grind_Concrete` for the `Tag` 
+
+> Use the appropriate tag for your grind, we are using concrete in this example, but for a metal handrail use `Grind_Metal`, and so forth
+
+![image](https://user-images.githubusercontent.com/65366947/88207335-78fcf280-cc04-11ea-8c57-bd5c5596c994.png)
+
+You have now successfully set up your very first grind. Go ahead and replicate this process for all 4 edges of our ledge
+
+> Use duplicating, copy/paste, and vertex snapping to accelerate this process
+
+![image](https://user-images.githubusercontent.com/65366947/88208119-99797c80-cc05-11ea-80c5-897fb85dca6e.png)
+
+## Lighting
+
+The final step that will be covered in this guide will be the *most basic* lighting for our scene. Please keep in mind that lighting is a very complex topic, so much so that proper AAA environment design teams have dedicated lighting artists. If you are interested in learning more about lighting, consult the [Lighting Guide] wiki page, or one of the external resources cited on that page.
 
 # Related Wiki Pages
 
