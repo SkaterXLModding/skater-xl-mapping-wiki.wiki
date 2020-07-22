@@ -16,6 +16,10 @@
 
   - [Lighting](#lighting)
 
+  - [Other Required Steps](#other-required-steps)
+
+  - [Compiling](#compiling)
+
 - [Related Wiki Pages](#related-wiki-pages)
 
 - [External Information Sources](#external-information-sources)
