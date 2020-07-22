@@ -287,6 +287,22 @@ You have now successfully set up your very first grind. Go ahead and replicate t
 
 The final step that will be covered in this guide will be the *most basic* lighting for our scene. Please keep in mind that lighting is a very complex topic, so much so that proper AAA environment design teams have dedicated lighting artists. If you are interested in learning more about lighting, consult the [Lighting Guide] wiki page, or one of the external resources cited on that page.
 
+Lighting in Unity is comprised of two different types: `Baked` and `Realtime`. Realtime lighting is exactly as the name implies, light that is calculated in real time during gameplay. Baked lighting, is light that is pre-calculated, or baked, in the editor. Baked lighting uses 2D lightmap textures to store the lighting information. What this means, is that realtime lighting is more computationally intensive on the end user at runtime than baked. Another advantage of baked lighting is it allows us to calculate indirect lighting, or the way light would naturally bounce off objects. Shadows in real life are not perfectly black, because of indirect lighting, and we want to simulate that same effect in our level design. Baked lighting has one drawback however; which is calculating lighting on dynamic objects. The skater in our case, is a dynamic object. You cannot precalculate the lighting on the skater, because the skater can move freely and there fore there is no way to apply a 2D texture of lighting to such a dynamic object in game. The way to calculate indirect lighting, on a dynamic object, and allow baked lighting to work as flawlessly in game as possible, is to use `LightProbes`, which calculate indirect lighting on dynamic objects. 
+
+Now that we have a very (**very**) basic grasp on some fundamental lighting concepts, we can use these to light our scene. The first step will be to set our *Directional Light* from `Realtime` to `Mixed` lighting.
+
+![image](https://user-images.githubusercontent.com/65366947/88216306-caf84500-cc11-11ea-8145-6b81e7266a0f.png)
+
+> It is recommended to keep the amount of `Realtime` and `Mixed` lights in your scene to an *absolute* minimum to save on performace
+
+This allows the directional light, which is essentially our simulated sunlight, to be included in both realtime, and baked lighting calculations. This is usually one of the few lights in our scene we will set to `Mixed` due to the performance cost of realtime lighting. Being a realtime light allows it to cast realtime shadows of the skater, which in this case we most definitely want.
+
+The next step is to tell the game what objects in our scene are going to be receiving baked lighting. For this example I will mark the ledge and ground as baked objects, and leave the skater model as dynamic for the sake of demonstration. 
+
+In the hierarchy, hold `Shift` and left click the objects we are settings as `Static` for light baking. Then in the top right of the inspector check the box next to the `Static` drop down. This will automatically set the objects to being fully static, which includes light baking. When prompted if we want to change children go ahead and select yes (although for this specific example it doesn't matter too much as the only children are grind colliders). Now you can check the drop down and see all the static properties that have been enabled. If you'd like to learn more about what all of these do, read more on the [unity manual](https://docs.unity3d.com/Manual/StaticObjects.html)
+
+![static](https://i.imgur.com/kv3BAQr.gif)
+
 It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. To learn more about post processing, check out the [Post Processing] wiki page, along with the external sources cited on that page.
 
 ![PP](https://i.imgur.com/3dQnxsh.gif)
@@ -301,6 +317,10 @@ It is worth noting, that a final adjustments of lighting are often best done in 
 
 [Advanced Collider Generation]
 
+[Introduction to Lighting]
+
+[Post Processing]
+
 # External Information Sources
 [Learning the Unity High Definition RP](https://learn.unity.com/project/high-definition-render-pipeline-tutorials)
 
@@ -313,6 +333,8 @@ It is worth noting, that a final adjustments of lighting are often best done in 
 [Unity Manual - Scene View Navigation](https://docs.unity3d.com/2017.3/Documentation/Manual/SceneViewNavigation.html)
 
 [Unity Manual - Hotkeys](https://docs.unity3d.com/2017.3/Documentation/Manual/UnityHotkeys.html)
+
+[Unity Manual - Static GameObjects](https://docs.unity3d.com/Manual/StaticObjects.html)
 
 [Creating a Park for Hondunes Map Importer](https://docs.google.com/document/d/1eLb3Rw7P3fenxeMKfMwqw59IzPWTkDFVVqWGN1hXo-E/edit) *Outdated*
 
