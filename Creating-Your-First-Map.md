@@ -303,6 +303,29 @@ In the hierarchy, hold `Shift` and left click the objects we are settings as `St
 
 ![static](https://i.imgur.com/kv3BAQr.gif)
 
+Now that the appropriate objects are marked static, the next step is to set up a very basic `LightProbe` network that will allow baked lighting to be calculated on dynamic objects as discussed earlier. In the hierarchy, right click, `Light > Light Probe Group`. This will spawn a new `Light Probe Group` comprised of 4 probes in the middle of your scene. Similar to editing the `Box Collider` component earlier, select the `Light Probe Group` game object and enable the `Edit Light Probes` toggle in the inspector panel. This will allow us to adjust the location of the probes.
+
+![image](https://user-images.githubusercontent.com/65366947/88219185-144a9380-cc16-11ea-9d0d-352b13e78c2f.png)
+
+By having the `Move Tool` selected, and then dragging in the 3D scene window, we can select multiple probes at once, similar to selecting multiple shortcuts on a Windows desktop.
+
+![image](https://user-images.githubusercontent.com/65366947/88219383-5b388900-cc16-11ea-8b32-53a402b3ff2a.png)
+
+Using the `Move Tool` and selecting the appropriate multiple probes at the same time, move them so that they are above the ground, and there is a stack in each corner as shown in the example below.
+
+![ProbesGIF](https://i.imgur.com/moooOoq.gif)
+
+Now that our objects are set to static and a basic `Light Probe Group` is set up, it is time to bake the lighting. To do so, we need to add the `Lighting Settings` window tab to our workspace. This can be accessed through `Window > Rendering > Lighting Settings`
+
+![image](https://user-images.githubusercontent.com/65366947/88220102-67711600-cc17-11ea-9ee0-d9ea403bf4f2.png)
+
+> Feel free to arrange this window in your workspace in a way that you find comfortable
+
+For this basic bake, we will only need to adjust a few settings. There are a lot of values that can be adjusted to tweak how lighting in your map is generated, but with this example we will be focusing on 3. Firstly, if it is not automatically populated, set the `Profile` to the profile that your scene is using. If you don't know what profile that is, select the `Sky and Fog Volume` in the hierarchy, then click on the profile in the inspector. This will highlight the applied profile asset in your project window
+
+
+![image](https://user-images.githubusercontent.com/65366947/88220392-c3d43580-cc17-11ea-9cc3-c8392b7ea402.png)
+
 It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. To learn more about post processing, check out the [Post Processing] wiki page, along with the external sources cited on that page.
 
 ![PP](https://i.imgur.com/3dQnxsh.gif)
