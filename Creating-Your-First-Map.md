@@ -72,6 +72,13 @@ Now that we are familiar with the basics of the Unity interface, it's time to cr
 
 ![image](https://user-images.githubusercontent.com/65366947/88115420-eb20f900-cb6a-11ea-90b7-9b6d34b4ebb3.png)
 
+Before getting into doing the SXL specific things, its important to get a well set up scene. One handy trick is to select the `Main Camera` object, and setting its layer to `Editor Only`. If the map is loaded into the game with a camera then it'll force the player cam to that camera object. If it is set to the `Editor Only` layer, then the camera will not be compiled in the runtime version of the map, but it can be used to preview things like lighting and post processing in the editor.
+
+![image](https://user-images.githubusercontent.com/65366947/88136848-0efe3200-cb9f-11ea-86f0-596c7f14f1c1.png)
+
+Now by right clicking in the hierarchy, you can create a new object. In this guide we are going to spawn a basic ground, and then place a cube on that plane, and make that cube a grindable ledge. So the first step is going to be to create the plane that will serve as the ground.
+
+![image](https://user-images.githubusercontent.com/65366947/88137432-618c1e00-cba0-11ea-8d75-7332d9dc7851.png)
 
 
 # Related Wiki Pages
