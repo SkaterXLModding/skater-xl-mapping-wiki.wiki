@@ -159,6 +159,43 @@ Skater XL uses things called `Grind Splines` to determine what is a surface for 
 
 Grind splines are made up of 2 core components: collider and spline. Colliders are what Unity uses to determine what objects exist as interactable, and the shape of the collider determines the shape of the objects physical existence. Skater XL's custom map importer uses code to locate spline objects, and essentially draw lines between them to calculate the location of grinds on custom maps.
 
+Using **Hondunes** spline technique, all grinds must be parented (sub-objects of, in the hierarchy) to one gameobject named `Grinds`. So the first step is to create this object. Similar to before with the `SpawnPoint`, right click in the hierarchy, `Create Empty`, then rename it appropriately. You will also notice in the example image below I have manually adjusted the transform values of this game object to that it is centered at the world origin of `0,0,0`. This step is not necessary, but recommended.
+
+![image](https://user-images.githubusercontent.com/65366947/88149068-69ee5400-cbb4-11ea-9058-7300c151ab51.png)
+
+Now, right click on the `Grinds` object, and `Create Empty` again. The new `Game Object`, should be a child of the `Grinds` object.
+
+![image](https://user-images.githubusercontent.com/65366947/88149943-99519080-cbb5-11ea-9ca6-b021f9a84bae.png)
+
+This new object will be the parent object of our first spline. These grind parents must follow a specific naming pattern to allow the game to not only register them as grind splines, but also dictate what sound the grind will make. The naming convention is as follows:
+
+```
+GrindSpline_<GrindType>_<GrindName>
+```
+
+> `<GrindName>` is fully optional, but recommended for the sake of organization further down the line
+
+### Grind Types
+
+```
+Grind_Metal
+Grind_Concrete
+Wood
+```
+
+### Examples of valid grind names
+```
+GrindSpline_Grind_Metal_DownRail
+GrindSpline_Wood_Bench
+GrindSpline_Grind_Concrete
+```
+
+In this specific example, we are going to use the `Grind_Concrete` sound on our ledge. 
+
+![image](https://user-images.githubusercontent.com/65366947/88151810-00704480-cbb8-11ea-8586-c39458182c53.png)
+
+After naming the spline object appropriately, the next step is to locate it 
+
 # Related Wiki Pages
 
 [Intro to 3D Modelling]
