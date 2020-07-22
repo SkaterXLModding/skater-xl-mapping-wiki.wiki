@@ -142,7 +142,7 @@ This is a good time to go ahead and save the scene. Simply right click on the `U
 
 > Press `Ctrl + S` often to save your scene regularly
 
-Before me move on with setting up the scene, it is important to add a spawn point, which will determine where the skater spawns in when loading into the map for the first time. Right click in the hierarchy, and `Create Empty`. Select the new `GameObject` and press F2, to rename the object. Rename the `GameObject` to `SpawnPoint` (case sensitive). 
+Before we move on with setting up the scene, it is important to add a spawn point, which will determine where the skater spawns in when loading into the map for the first time. Right click in the hierarchy, and `Create Empty`. Select the new `GameObject` and press F2, to rename the object. Rename the `GameObject` to `SpawnPoint` (case sensitive). 
 
 ![image](https://user-images.githubusercontent.com/65366947/88140323-5dfb9580-cba6-11ea-88e7-77185ce597fa.png)
 
