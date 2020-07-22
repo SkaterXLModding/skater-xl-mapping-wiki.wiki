@@ -338,6 +338,54 @@ It is worth noting, that a final adjustments of lighting are often best done in 
 
 ![PP](https://i.imgur.com/3dQnxsh.gif)
 
+## Other Required Steps
+
+As of 7/22/20 there is one more required step to create an SXL map. This section may be deprecated and removed with an upcoming patch.
+
+On the `Sky and Fog Volume` game object, add an exposure `Override` to the `Volume` component. This is required to avoid a 100% map loading error
+
+![image](https://user-images.githubusercontent.com/65366947/88226129-7a3c1880-cc20-11ea-8783-ed01484fd427.png)
+
+## Compiling
+
+Now that everything we need to make a baseline SXL map is set up, it is time to compile (export/build) the scene into an `AssetBundle` for the game to read. First, open the `Package Manager` window. This can be found in `Window > Package Manager`
+
+![image](https://user-images.githubusercontent.com/65366947/88226363-d3a44780-cc20-11ea-888b-932b60b4f2d9.png)
+
+After allowing the package manager a moment to load in all the packages, scroll down and select the `Asset Bundle Browser` package, and click the `Install` button in the bottom right
+
+![image](https://user-images.githubusercontent.com/65366947/88226477-f9c9e780-cc20-11ea-9cba-8377eb799598.png)
+
+Once Unity has finished importing the package to the project, it can be accessed through `Window > Asset Bundle Browser`
+
+> Recommended to organize this along with your other window tabs somewhere easily accessible 
+
+Navigate the project window to the location your SXL scene is stored, in this case it is in the `Scenes` folder. Select this scene asset so that it appears in the inspector. In the bottom of the inspector there is an `AssetBundle` drop down initially labeled "None". Select this and click `New`, then type in a name for your map file.
+
+![image](https://user-images.githubusercontent.com/65366947/88226686-4d3c3580-cc21-11ea-977e-6b1b158ef49d.png)
+
+Click back on the scene view, after a moment of loading unity will prompt you that the open scene has been modified externally, select `Reload`
+
+![image](https://user-images.githubusercontent.com/65366947/88226918-ac9a4580-cc21-11ea-8e19-e54293c7bdb1.png)
+
+Now select the asset bundle browser window tab, and click the refresh button in the top right. After a moment your bundle should appear in the list. Here we can easily view the asset bundle contents and information.
+
+![image](https://user-images.githubusercontent.com/65366947/88227053-dd7a7a80-cc21-11ea-81e3-6b2289c085b7.png)
+
+Select the `Build` tab at the top of the asset bundle browser. Expand the `Advanced Settings` section. From the `Compression` dropdown, select `Chunk Based Compression (LZ4)`. This compression system allows for faster in game loading times at a very slight increase file size over the traditional LZMA method.
+
+![image](https://user-images.githubusercontent.com/65366947/88227210-1ca8cb80-cc22-11ea-9f68-b4526a7585a7.png)
+
+> If you would like, you can change the output path, but for this guide we will leave it default
+
+Finally, click the `Build` button. Unity will now begin the process of compiling the asset bundle that we will use as our map file. 
+
+> This process can take a long time, especially on the first pass, and any other pass after significant changes to the project, maybe get another drink
+
+![coffee2](https://user-images.githubusercontent.com/65366947/88108419-a5116880-cb5d-11ea-8f86-000a0c5b35bb.jpg)
+
+
+
 # Related Wiki Pages
 
 [Intro to 3D Modelling]
