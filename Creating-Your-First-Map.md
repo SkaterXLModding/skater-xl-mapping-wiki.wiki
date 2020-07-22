@@ -178,5 +178,7 @@ Grind splines are made up of 2 core components: collider and spline. Colliders a
 
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
 
+[Creating a Park for Hondunes Map Importer](https://docs.google.com/document/d/1eLb3Rw7P3fenxeMKfMwqw59IzPWTkDFVVqWGN1hXo-E/edit) *Outdated*
+
 
 ## [Back to top](#)
