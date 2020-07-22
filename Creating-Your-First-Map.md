@@ -66,6 +66,16 @@ We can briefly take a look at some of the default tabs in our Unity editor, and 
 
 ![tools](https://user-images.githubusercontent.com/65366947/88113180-28cf5300-cb66-11ea-99bd-9594b1c09542.png)
 
+Something that may take a minute to get used to, especially if you are not previously familiar with other 3D workspace programs, is navigating the scene window. Learning the navigational hotkeys and shortcuts can be very useful for this aspect
+
+![image](https://user-images.githubusercontent.com/65366947/88201682-9f1e9480-cbfc-11ea-9e52-108ab2c53265.png)
+
+You can find more information on hotkeys and shortcuts in the unity editor at these pages:
+
+[Unity Manual - Hotkeys](https://docs.unity3d.com/2017.3/Documentation/Manual/UnityHotkeys.html)
+
+[Unity Manual - Scene View Navigation](https://docs.unity3d.com/2017.3/Documentation/Manual/SceneViewNavigation.html)
+
 ## Setting Up a Scene
 
 Now that we are familiar with the basics of the Unity interface, it's time to create the scene we will be working in. Simply go `File > New Scene` to do so
@@ -196,6 +206,24 @@ In this specific example, we are going to use the `Grind_Concrete` sound on our 
 
 After naming the spline object appropriately, the next step is to locate it 
 
+![image](https://user-images.githubusercontent.com/65366947/88202035-253adb00-cbfd-11ea-967f-adeb35babd0e.png)
+
+Using the same 3D viewport implements as earlier, we can easily eyeball this empty game object into place. This particular object does not need to be super accurately placed, a near estimate is satisfactory as this will really only act as a container to control the next points we create. Once this object is in place, we will right click on our `GrindSpline` object (or press `Alt + Shift + N`) and create a child empty. These children of the `GrindSpline` object are the points that "draw" the spline in the map importer. Splines are automatically calculated from point to point, allowing for both simple and complex splines to be quickly created. These points do not require any sort of naming convention to function.
+
+In this example, the spline points should be positioned at either end of the edge of the ledge. While they can be estimated roughly into place as with the parent object, it is best to be precise with these. By selecting the `Move Tool`, clicking in the scene viewport to make sure it is the active window tab, and then holding the `V` key, we can enable vertex snapping. Now when moving the mouse, the `GameObject` will automatically snap to a vertex on the 3D models in the scene. This allows us to easily align this point to an exact edge.
+
+![image](https://user-images.githubusercontent.com/65366947/88202579-f1ac8080-cbfd-11ea-807a-9edc8cac4fb1.png)
+
+> One thing to keep in mind, although not pertinent to this particular example, is that the green axis arrow on the move tool indicates the orientation of the grind normal. In simple terms, the green arrow, is the upwards lean of the grind. On a flat ledge like this leaving it default is what we want, but for instance on a down feature like a handrail, we would want to angle that using the `Rotation` tool so that it aligns perpendicularly to the grinding surface.
+
+Now by pressing `Ctrl + D` with the `GameObject` selected still, we can duplicate this spline point. Once again, using the `Move Tool` and vertex snapping, to easily align the spline point, this time with the far corner.
+
+![image](https://user-images.githubusercontent.com/65366947/88203541-db52f480-cbfe-11ea-9f70-456bb1355da5.png)
+
+The spline hierarchy should now look like this
+
+![image](https://user-images.githubusercontent.com/65366947/88204773-a3e54780-cc00-11ea-99fa-b63b2450b4e9.png)
+
 # Related Wiki Pages
 
 [Intro to 3D Modelling]
@@ -214,6 +242,10 @@ After naming the spline object appropriately, the next step is to locate it
 [High Definition RP Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@7.3/manual/index.html)
 
 [Unity User Manual](https://docs.unity3d.com/Manual/index.html)
+
+[Unity Manual - Scene View Navigation](https://docs.unity3d.com/2017.3/Documentation/Manual/SceneViewNavigation.html)
+
+[Unity Manual - Hotkeys](https://docs.unity3d.com/2017.3/Documentation/Manual/UnityHotkeys.html)
 
 [Creating a Park for Hondunes Map Importer](https://docs.google.com/document/d/1eLb3Rw7P3fenxeMKfMwqw59IzPWTkDFVVqWGN1hXo-E/edit) *Outdated*
 
