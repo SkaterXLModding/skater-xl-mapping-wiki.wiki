@@ -112,7 +112,42 @@ The skater will spawn with the board at the axis indicator gizmo location, and w
 
 ## Setting Up Tags and Layers
 
-One tool SXL uses in Unity to determine certain functions of the objects we create in Unity is the Layer and Tag systems. We can, for instance, use tags to communicate to the game where to play brick rolling sounds, or to determine whether a bowl uses the AutoPump function or not. As such, it is important to set these up in a specific way so that the game can read information appropriately. 
+One tool SXL uses in Unity to determine certain functions of the objects we create in Unity is the Layer and Tag systems. We can, for instance, use tags to communicate to the game where to play brick rolling sounds, or to determine whether a bowl uses the AutoPump function or not. As such, it is important to set these up in a specific way so that the game can read information appropriately.
+
+To set up the appropriate layers and tags, click the `Layers` drop down in the top right of the editor, and select `Edit Layers` from the menu.
+
+![image](https://user-images.githubusercontent.com/65366947/88142827-07448a80-cbab-11ea-845b-db11bf09c555.png) 
+
+Expand the categories for Layers and Tags, and add new ones using the following tables. Ordering, number, and capitalization are important.
+
+### Layers 
+
+Layer # | Layer Name
+--------|-------
+12 | Grindable
+16 | Coping
+
+### Tags
+
+Tag # | Tag Name
+------|------
+0 | Concrete
+1 | Wood
+2 | Metal
+3 | SpawnPoint
+4 | AutoRevert
+5 | AutoPumpAndRevert
+6 | Grind_Concrete
+7 | Grind_Metal
+8 | Surface_Concrete
+9 | Surface_Wood
+10| Surface_Brick
+11| Surface_Tarmac
+12| AutoRevert_Concrete
+13| AutoPumpAndRevert_Concrete
+14| Surface Grass
+
+
 
 
 
