@@ -96,6 +96,23 @@ Right click in the hierarchy to spawn another 3D object, this time a cube. By us
 
 ![image](https://user-images.githubusercontent.com/65366947/88139502-aca83000-cba4-11ea-9c71-7f596775df1e.png)
 
+Now with a little bit of tweaking the ledge in the 3D viewport with the various tools at our disposal, we can easily resize the cube to resemble a more skatable feature.
+
+![image](https://user-images.githubusercontent.com/65366947/88139789-4839a080-cba5-11ea-8539-e111b92b4ad8.png)
+
+This is a good time to go ahead and save the scene. Simply right click on the `Untitled` name of the scene in the hierarchy and then select `Save Scene As`. It is recommended you save your scene in the `Scenes` folder.
+
+![image](https://user-images.githubusercontent.com/65366947/88139962-a6ff1a00-cba5-11ea-99ff-7f51a84177ca.png)
+
+Before me move on with setting up the scene, it is important to add a spawn point, which will determine where the skater spawns in when loading into the map for the first time. Right click in the hierarchy, and `Create Empty`. Select the new `GameObject` and press F2, to rename the object. Rename the `GameObject` to `SpawnPoint` (case sensitive). 
+
+![image](https://user-images.githubusercontent.com/65366947/88140323-5dfb9580-cba6-11ea-88e7-77185ce597fa.png)
+
+The skater will spawn with the board at the axis indicator gizmo location, and will always spawn pointing along the blue arrow. In the above example, the skater spawns just to the right corner of the box, looking towards it. 
+
+## Setting Up Tags and Layers
+
+One tool SXL uses in Unity to determine certain functions of the objects we create in Unity is the Layer and Tag systems. We can, for instance, use tags to communicate to the game where to play brick rolling sounds, or to determine whether a bowl uses the AutoPump function or not. As such, it is important to set these up in a specific way so that the game can read information appropriately. 
 
 
 
