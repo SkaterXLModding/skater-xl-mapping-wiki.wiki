@@ -14,6 +14,8 @@
 
   - [Creating Grinds](#creating-grinds)
 
+  - [Lighting](#lighting)
+
 - [Related Wiki Pages](#related-wiki-pages)
 
 - [External Information Sources](#external-information-sources)
@@ -284,6 +286,10 @@ You have now successfully set up your very first grind. Go ahead and replicate t
 ## Lighting
 
 The final step that will be covered in this guide will be the *most basic* lighting for our scene. Please keep in mind that lighting is a very complex topic, so much so that proper AAA environment design teams have dedicated lighting artists. If you are interested in learning more about lighting, consult the [Lighting Guide] wiki page, or one of the external resources cited on that page.
+
+It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. To learn more about post processing, check out the [Post Processing] wiki page, along with the external sources cited on that page.
+
+![PP](https://i.imgur.com/3dQnxsh.gif)
 
 # Related Wiki Pages
 
