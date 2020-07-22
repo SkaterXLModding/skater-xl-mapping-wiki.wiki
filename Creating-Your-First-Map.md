@@ -1,5 +1,24 @@
 # ![Header](https://user-images.githubusercontent.com/65366947/88099316-de42dc00-cb4f-11ea-9063-2159efd7bdb8.png)
 
+# Table of Contents
+
+- [Welcome](#welcome)
+
+  - [Getting Started](#getting-started)
+
+  - [Introduction to Unity](#introduction-to-unity)
+
+  - [Setting Up a Scene](#setting-up-a-scene)
+
+  - [Setting Up Tags and Layers](#setting-up-tags-and-layers)
+
+  - [Creating Grinds](#creating-grinds)
+
+- [Related Wiki Pages](#related-wiki-pages)
+
+- [External Information Sources](#external-information-sources)
+
+
 # Welcome
 
 This guide will cover the first, and most basic, steps required to create a Skater XL map. For the sake of being beginner friendly, we will not use any 3rd party plugins of any kind, and this guide will be focusing completely on the Unity engine aspects of the process. For modelling guides please check the [modelling guides] sections. As always, you can refer to the [related pages](#related-wiki-pages) at the bottom.
