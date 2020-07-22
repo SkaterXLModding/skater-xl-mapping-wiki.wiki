@@ -114,6 +114,8 @@ This is a good time to go ahead and save the scene. Simply right click on the `U
 
 ![image](https://user-images.githubusercontent.com/65366947/88139962-a6ff1a00-cba5-11ea-99ff-7f51a84177ca.png)
 
+> Press `Ctrl + S` often to save your scene regularly
+
 Before me move on with setting up the scene, it is important to add a spawn point, which will determine where the skater spawns in when loading into the map for the first time. Right click in the hierarchy, and `Create Empty`. Select the new `GameObject` and press F2, to rename the object. Rename the `GameObject` to `SpawnPoint` (case sensitive). 
 
 ![image](https://user-images.githubusercontent.com/65366947/88140323-5dfb9580-cba6-11ea-88e7-77185ce597fa.png)
@@ -220,9 +222,11 @@ Now by pressing `Ctrl + D` with the `GameObject` selected still, we can duplicat
 
 ![image](https://user-images.githubusercontent.com/65366947/88203541-db52f480-cbfe-11ea-9f70-456bb1355da5.png)
 
-The spline hierarchy should now look like this
+The spline hierarchy should now look like this.  The blue line indicates where the importer will draw the spline for the skater to follow in game.
 
-![image](https://user-images.githubusercontent.com/65366947/88204773-a3e54780-cc00-11ea-99fa-b63b2450b4e9.png)
+![image](https://i.imgur.com/W3oVoQ2.gif)
+
+Now we need to implement the second core component of grinds, the collider. As we do not want this entire surface to trigger a grind (the middle of the ledge should be rideable as a normal surface) we need to give it specific colliders for each edge we want to be a grind.
 
 # Related Wiki Pages
 
