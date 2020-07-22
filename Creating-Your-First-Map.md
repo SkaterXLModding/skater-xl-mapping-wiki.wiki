@@ -80,6 +80,24 @@ Now by right clicking in the hierarchy, you can create a new object. In this gui
 
 ![image](https://user-images.githubusercontent.com/65366947/88137432-618c1e00-cba0-11ea-8d75-7332d9dc7851.png)
 
+Next lets go ahead and get a 3D model of the skater for size reference before setting up a ledge. A low poly reference model can be found [here](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/raw/master/Resources/SkaterXL_Model_LOWPOLY.fbx). To keep the project organized, create a new folder in your Assets folder in the project window, in this guide we'll just call it `Models`.
+
+![image](https://user-images.githubusercontent.com/65366947/88138886-6d2d1400-cba3-11ea-93c7-f79e4a7642f2.png)
+
+You can now simply drag and drop the .fbx file of the skater from your windows explorer into the models folder in the project window.
+
+![image](https://user-images.githubusercontent.com/65366947/88139141-f6444b00-cba3-11ea-85e8-2459c3f2e24a.png)
+
+Back in the Unity Editor simply drag and drop the model into the 3D scene viewport.
+
+![image](https://user-images.githubusercontent.com/65366947/88139306-48856c00-cba4-11ea-9dce-0e09d724db2f.png)
+
+Right click in the hierarchy to spawn another 3D object, this time a cube. By using the move tool we can rearrange the scene so the reference skater is next to the cube.
+
+![image](https://user-images.githubusercontent.com/65366947/88139502-aca83000-cba4-11ea-9c71-7f596775df1e.png)
+
+
+
 
 # Related Wiki Pages
 
