@@ -384,7 +384,17 @@ Finally, click the `Build` button. Unity will now begin the process of compiling
 
 ![coffee2](https://user-images.githubusercontent.com/65366947/88108419-a5116880-cb5d-11ea-8f86-000a0c5b35bb.jpg)
 
+Once unity has finished the build process, you can quickly navigate to the assetbundle location by right clicking the `Assets` folder in the project window, and selecting `Show in Explorer`
 
+Once in your windows explorer, look for the `File` type item that has the name you assigned. This should be the only file in your AssetBundles folder >2kb
+
+![image](https://user-images.githubusercontent.com/65366947/88227936-3d255580-cc23-11ea-8ef6-0bd17adc45be.png)
+
+Copy paste this file to your maps folder.
+
+Congratulations, you just made a map for Skater XL!
+
+![image](https://user-images.githubusercontent.com/65366947/88228289-cccb0400-cc23-11ea-9f2e-1802b4bf2b3d.png)
 
 # Related Wiki Pages
 
