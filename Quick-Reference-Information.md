@@ -1,5 +1,12 @@
 # Here you can quickly find info that is commonly needed to refer back to in SXL mapping.
 
+# Table of Contents
+
+- [Layers and Tags](#tags-and-layers)
+- [Map Previews](#map-previews)
+
+## Tags and Layers
+
 ### Layers 
 
 Layer # | Layer Name
@@ -27,3 +34,11 @@ Tag # | Tag Name
 12| AutoRevert_Concrete
 13| AutoPumpAndRevert_Concrete
 14| Surface Grass
+
+## Map Previews
+
+This is a short guide on how to create a map preview that will show in the main menu. 
+
+1. Add a .png to the same folder your map is in
+2. Title the .png the exact same as the map
+3. You are done that was very easy
