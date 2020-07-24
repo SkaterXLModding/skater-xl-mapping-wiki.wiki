@@ -2,7 +2,7 @@
 
 # Welcome
 
-This guide will be going over using Dreamteck splines to create grinds for your Skater XL map. This is the very tool the developers use for creating grinds on official game maps. This is, therefore, the most stable and reliable method for splining SXL custom maps. This guide will cover basic grinds, as well as more complex grind layouts. This guide will **not** be covering custom collider generation, project set up, or any other splining techniques. For more information regarding such topics, please refer to the [Related Wiki Pages](#related-wiki-pages) section.
+This guide will be going over using Dreamteck splines to create grinds for your Skater XL map. This is the very tool the developers use for creating grinds on official game maps. This is, therefore, the most stable and reliable method for splining SXL custom maps. This guide will cover basic grinds, as well as more complex grind layouts. This guide will **not** be covering custom collider generation, project set up, or any non-dreamteck splining techniques. For more information regarding such topics, please refer to the [Related Wiki Pages](#related-wiki-pages) section.
 
 ## Installation and Setup
 
