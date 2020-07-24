@@ -12,6 +12,18 @@ Hello and welcome to the Skater XL map creation Wiki! Check out the list of docu
 
 [Quick Reference Information](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Quick-Reference-Information)
 
+# Complete Wiki Table of Contents
+
+[Creating Your First Map](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Creating-Your-First-Map)
+
+[Post Processing](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing)
+
+[Quick Reference Information](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Quick-Reference-Information)
+
+[Upgrading to 1.0](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Upgrading-to-1.0)
+
+
+
 # Recommended External Sources
 
 [Unity - HD Render Pipeline Overview](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@8.2/manual/index.html)
