@@ -339,7 +339,7 @@ Once you have adjusted these settings appropriately, go ahead and click the `Gen
 
 ![image](https://user-images.githubusercontent.com/65366947/88221185-f03c8180-cc18-11ea-94ce-810e875151ce.png)
 
-It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. To learn more about post processing, check out the [Post Processing](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing) wiki page, along with the external sources cited on that page.
+It is worth noting, that a final adjustments of lighting are often best done in `PostProcessing` rather than directly applied through physical lighting. A good example of this is simply by disabling and enabling the `PostProcessing` stack in the SampleScene. By default, if Unity does not detect any Post Processing volumes in the project, it will generate a baseline one for you. To learn more about post processing, check out the [Post Processing](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing) wiki page, along with the external sources cited on that page.
 
 ![PP](https://i.imgur.com/3dQnxsh.gif)
 
