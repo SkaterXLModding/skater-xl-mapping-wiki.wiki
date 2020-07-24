@@ -32,5 +32,51 @@ Once the plugin has been imported you will be greeted by the Dreamteck welcome s
 
 ## Getting Started
 
+There are quite a few different ways to organize your map's hierarchy, and while there really are no *wrong* ways to do so, there are definitely some methods that are more efficient than others. When working with splines, particularly on larger maps with a high spline count, staying organized is quite critical. 
 
+In the example below, note the flow of object parenting and organization. The overall mesh of the hubba is the parent of an empty `GameObject`, which has the grind colliders related to this particular hubba as children. The naming of these objects does not actually matter, and comes down to personal preference. While this hierarchy layout is by no means a requirement, it is generally recommended to work with some sort of consistent system on your projects to keep workflow tidy and as efficient as possible. On a small map as in the example below, it is very easy to get away with a poor organizational system, but such bad habits can become dangerous on larger projects.
 
+![image](https://user-images.githubusercontent.com/65366947/88433315-abe4e900-cdb2-11ea-8725-3d7bdfc78fd0.png)
+
+Another tip when using Dreamteck, is to adjust user preferences before starting work. This can save a fair bit of time by requiring fewer repetitive clicks over time. Navigate to `Edit > Preferences` to open the `Preferences` panel. Select the `Dreamteck > Splines` tab. Feel free to set up these preferences as desired. It is recommended by this guide to use the `Linear` spline type by default, as that is the most common spline type used when making SXL maps.
+
+![image](https://user-images.githubusercontent.com/65366947/88433747-84425080-cdb3-11ea-8fe2-4c56b9a80c2c.png)
+> Duplicating splines a lot? Use `Local` as your default `Space`
+
+## Creating a Spline
+
+The first step to creating a spline with Dreamteck, as with any spline method, is to have your collider base setup. In this specific example I'm using a basic custom mesh for a kinked hubba. We will briefly touch on using multiple primitive colliders in this guide as well. If you'd like to learn more about collider types and their pros and cons, check the [Advanced Colliders] wiki page.
+
+We will start by setting the collider object to the `Grindable` (or `Coping` if desired) layer, as well as tagging it with the appropriate sound tag. The appropriate tags are `Wood`, `Grind_Concrete`, and `Grind_Metal`
+
+> Don't remember all the tags and layers you need in your project? Check [here](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Quick-Reference-Information#tags-and-layers)
+
+Next step is to add the spline component to the grind colliders. Select the desired objects in the hierarchy, then in the inspector, select `Add Component` and search for "Spline". Add a `Spline Computer` component.
+
+![image](https://user-images.githubusercontent.com/65366947/88441627-7ba74580-cdc6-11ea-99c2-fbe048458489.png)
+> Although you cannot edit multiple Dreamteck splines at the same time, you can add/remove them to multiple objects at once
+
+Select the first collider that needs a spline. Click the `+` to add a new spline point
+
+![image](https://user-images.githubusercontent.com/65366947/88441995-bb226180-cdc7-11ea-997d-b39eaffa3199.png)
+
+Once this is enabled, the contextual inspector panel will change options slightly. It is highly recommended to leave these settings at their default values, at least for now. 
+
+![image](https://user-images.githubusercontent.com/65366947/88442085-ff156680-cdc7-11ea-8a49-98307bba82fb.png)
+
+Now add spline points along the collider, starting at one end and moving to the other. Once completed, hold right mouse button, and left click to finish the spline. 
+
+![image](https://user-images.githubusercontent.com/65366947/88442107-17858100-cdc8-11ea-9b49-077dd810e710.png)
+
+### Tips for placing points
+
+- With kinks, place one point before the kink, and another on the other side of the kink
+
+- For curved features, try using `Catmull Rom` or `B Spline` types to try and smooth out the curve with fewer points
+
+Before exiting edit mode, it is important to double check the normals of the spline. Normals on splines are what tell the skater where "Up" is on the grind, as well as helping angle the skater appropriately for non-flat grinds. To quickly check all normals on a spline, select the `Set Point Normals` button from the Dreamteck tools menu, then `Select > All` from the dropdown for point selection. 
+
+![image](https://user-images.githubusercontent.com/65366947/88442588-f32aa400-cdc9-11ea-9c5c-0acec1455e31.png)
+> Note the normals change from the flat to the down sections of the hubba
+
+The `Point Operations` drop down can be used to quickly set points in a specific direction, often setting normals to `Up`, then hand adjusting them with the handle gizmo is a fairly effective method.
