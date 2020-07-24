@@ -42,3 +42,12 @@ This is a short guide on how to create a map preview that will show in the main 
 1. Add a .png to the same folder your map is in
 2. Title the .png the exact same as the map
 3. You are done that was very easy
+
+## Naming Your Maps
+
+- Never use a full stop, or period, in the name of your map
+  - :heavy_check_mark: MyMapV1
+  - :x: MyMapV1.0
+- Add `by UserName` at the end to have it show the creator in the main menu screen
+  - ✔️ MyMapV1 by UserName
+  - ❌ MyMapV1 - Username
