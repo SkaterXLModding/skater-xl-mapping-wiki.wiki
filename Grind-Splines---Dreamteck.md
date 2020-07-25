@@ -135,4 +135,4 @@ If you'd like to duplicate an entire object, splines and all, simply set the spl
 
 [Dreamteck Splines - User Manual](https://dreamteck.io/page/dreamteck_splines/user_manual.pdf)
 
-# [Back to Top](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Grind-Splines---Dreamteck#)
+## [Back to Top](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Grind-Splines---Dreamteck#)
