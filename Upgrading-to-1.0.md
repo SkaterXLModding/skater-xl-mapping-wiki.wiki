@@ -96,7 +96,7 @@ Now at the bottom of your lighting settings window you can click Generate Lighti
 > Check the first step in [Fixing our Project](#fixing-our-project)
 
 ### Why is my map all grey?
-> You missed a step on the lighting somewhere, follow the steps again to try and find the step you have missed
+> Try turning up the intensity of your lights
 
 ### My map loads to 100% and then hangs on black screen
 > Add the Exposure component to your Scene Settings Volume
