@@ -4,8 +4,13 @@
 
 - [Welcome](#welcome)
 
-  - [Installation and Setup](installation-and-setup)
-  - [Getting Started](installation-and-setup)
+  - [Installation and Setup](#installation-and-setup)
+  - [Getting Started](#getting-started)
+  - [Creating a Spline](#creating-a-spline)
+    - [Tips For Placing Points](#tips-for-placing-points)
+    - [Tips For Adjusting Normals](#tips-for-adjusting-normals)
+  - [Creating a Spline With Multiple Colliders](#creating-a-spline-with-multiple-colliders)
+  - [Speeding Up Workflow](#speeding-up-workflow)
 
 - [Related Wiki Pages](#related-wiki-pages)
 
@@ -82,7 +87,7 @@ Before exiting edit mode, it is important to double check the normals of the spl
 
 The `Point Operations` drop down can be used to quickly set points in a specific direction, often setting normals to `Up`, then hand adjusting them with the handle gizmo is a fairly effective method.
 
-### Tips for adjusting normals
+### Tips For Adjusting Normals
 
 - Normals should be perpendicular to the grind orientation
 
@@ -117,3 +122,15 @@ If you'd like to duplicate an entire object, splines and all, simply set the spl
 
 ![image](https://user-images.githubusercontent.com/65366947/88443244-60d7cf80-cdcc-11ea-936e-b60b4daee9c6.png)
 > Note that if you leave the spline `Space` set to `Local`, it is possible that the object scale, location, and rotation can have undesirable effects on the functionality of the spline. It is recommended to set back to `World` `Space`
+
+# Related Wiki Pages
+
+[Colliders]
+
+[Bills Splines]
+
+# External Information Sources
+
+[Unity Asset Store - Dreamteck Splines](https://assetstore.unity.com/packages/tools/utilities/dreamteck-splines-61926)
+
+[Dreamteck Splines - User Manual](https://dreamteck.io/page/dreamteck_splines/user_manual.pdf)
