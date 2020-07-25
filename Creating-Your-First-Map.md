@@ -192,7 +192,7 @@ Before moving on from this section, go ahead now and select the SpawnPoint objec
 
 ## Creating Grinds
 
-Skater XL uses things called `Grind Splines` to determine what is a surface for the skater to grind and slide. It is up to mappers to set up these grinds for the game to read upon loading the map. There are a small variety of different methods that can be used to create these splines, but in this guide we will be focusing on the **Hondunes** method, as it is 100% free, and does not require us to install any 3rd party assets of any kind. That being said, the **Hondunes** spline method is also arguably the least user friendly, and most tedious way to create grinds for a map. Feel free to skip this section of the guide and use the [Bill] (free community made editor plugin)or [Dreamteck] (paid, official dev used plugin) methods instead.
+Skater XL uses things called `Grind Splines` to determine what is a surface for the skater to grind and slide. It is up to mappers to set up these grinds for the game to read upon loading the map. There are a small variety of different methods that can be used to create these splines, but in this guide we will be focusing on the **Hondunes** method, as it is 100% free, and does not require us to install any 3rd party assets of any kind. That being said, the **Hondunes** spline method is also arguably the least user friendly, and most tedious way to create grinds for a map. Feel free to skip this section of the guide and use the [Bill] (free community made editor plugin)or [Dreamteck](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Grind-Splines---Dreamteck) (paid, official dev used plugin) methods instead.
 
 > [Bills Spline Tool] is recommended for beginners
 
@@ -405,7 +405,7 @@ Congratulations, you just made a map for Skater XL!
 
 [Intro to 3D Modelling]
 
-[Dreamteck Splines]
+[Dreamteck Splines](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Grind-Splines---Dreamteck)
 
 [Bill's Splines]
 
