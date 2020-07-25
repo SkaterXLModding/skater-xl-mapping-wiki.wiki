@@ -64,7 +64,7 @@ Once this is enabled, the contextual inspector panel will change options slightl
 
 ![image](https://user-images.githubusercontent.com/65366947/88442085-ff156680-cdc7-11ea-8a49-98307bba82fb.png)
 
-Now add spline points along the collider, starting at one end and moving to the other. Once completed, hold right mouse button, and left click to finish the spline. 
+Now add spline points along the collider, starting at one end and moving to the other. If placing on a simple flat object, simply place a point at the start, and a point at the end. Only add new points where the grind will change directions. When placing splines on kinked features, place a point before and after each kink. As long as `Surface` is selected (should be default) as the place method, the points will place directly on the collider. Once completed, hold right mouse button, and left click to finish the spline. 
 
 ![image](https://user-images.githubusercontent.com/65366947/88442107-17858100-cdc8-11ea-9b49-077dd810e710.png)
 
@@ -74,9 +74,46 @@ Now add spline points along the collider, starting at one end and moving to the 
 
 - For curved features, try using `Catmull Rom` or `B Spline` types to try and smooth out the curve with fewer points
 
+
 Before exiting edit mode, it is important to double check the normals of the spline. Normals on splines are what tell the skater where "Up" is on the grind, as well as helping angle the skater appropriately for non-flat grinds. To quickly check all normals on a spline, select the `Set Point Normals` button from the Dreamteck tools menu, then `Select > All` from the dropdown for point selection. 
 
 ![image](https://user-images.githubusercontent.com/65366947/88442588-f32aa400-cdc9-11ea-9c5c-0acec1455e31.png)
 > Note the normals change from the flat to the down sections of the hubba
 
 The `Point Operations` drop down can be used to quickly set points in a specific direction, often setting normals to `Up`, then hand adjusting them with the handle gizmo is a fairly effective method.
+
+### Tips for adjusting normals
+
+- Normals should be perpendicular to the grind orientation
+
+- For bowl and transition coping, you can angle the normals in by a few degrees to let skaters exit grinds smoothly without popping
+
+- Don't be afraid to experiment
+
+You can now double click to exit the spline editor, and have a fully set up spline.
+
+## Creating a Spline With Multiple Colliders
+
+It is very common practice to use primitive colliders where possible, and is in fact highly recommended from the devs themselves. Although we will not cover the placement and generation of primitive colliders for grinds in this guide, it is still necessary to cover how to place splines on said colliders. If you'd like to learn more about setting up primitive colliders for grinds quickly, check the [wiki page] on the topic.
+
+As you can see in the example image below, the workflow is essentially the same. The spline component is attached to an empty game object,  and the colliders are all parented to the spline component. By setting the parent object to the `Grindable` or `Coping` layer, unity can automatically set all the children to that layer as well.
+
+!
+[image](https://user-images.githubusercontent.com/65366947/88443853-efe5e700-cdce-11ea-969d-d928b1a8206f.png)
+
+## Speeding Up Workflow
+
+There are a number of ways to make slight improvements in the workflow of placing lots of splines. We will cover a few of the most common methods in this section of the guide, but remember to always be open to improving upon whatever methods you use. Always ask yourself "Am I doing this in the best way I could?"
+
+- Copy/Paste
+
+By right clicking the component, you can `Copy Component`. Then move to another `Spline Computer` component on another grind, and `Paste component values`, or even just paste component on a collider with no computer. By simply using the `Move Tool` on the points, you can easily reposition the spline in place.
+
+![image](https://user-images.githubusercontent.com/65366947/88443155-0fc7db80-cdcc-11ea-91e8-2595dfc4d1a9.png)
+
+- Duplicating
+
+If you'd like to duplicate an entire object, splines and all, simply set the spline `Space` to `Local` and the splines will now move with their parent objects.
+
+![image](https://user-images.githubusercontent.com/65366947/88443244-60d7cf80-cdcc-11ea-936e-b60b4daee9c6.png)
+> Note that if you leave the spline `Space` set to `Local`, it is possible that the object scale, location, and rotation can have undesirable effects on the functionality of the spline. It is recommended to set back to `World` `Space`
