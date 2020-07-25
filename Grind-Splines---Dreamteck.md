@@ -14,7 +14,7 @@
 
 - [Related Wiki Pages](#related-wiki-pages)
 
-- [External Information Sources](external-information-sources]
+- [External Information Sources](#external-information-sources]
 
 # Welcome
 
