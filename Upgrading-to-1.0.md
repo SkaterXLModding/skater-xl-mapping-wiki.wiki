@@ -1,5 +1,15 @@
 # ![topheader](https://user-images.githubusercontent.com/65366947/88029978-87a5b580-caef-11ea-908a-5569585aaeb3.png)
 
+# Table of Contents
+
+- [Welcome](#welcome)
+  - [Getting Started](#getting-started)
+  - [Fixing Project](#fixing-project)
+  - [Fixing Lighting](#fixing-lighting)
+- [FAQ](#faq)
+- [Related Wiki Pages](#related-wiki-pages)
+- [External Information Sources](#external-information-sources)
+
 # Welcome
 
 This guide covers the basic steps required to upgrade a SkaterXL map from V3 to be functioning in the release 1.0 build. This guide does not cover any in depth steps that are different in the new version of unity we are now using, please refer to the other wiki pages or [external sources](#external-information-sources) that cover these topics. Check the [related pages](#related-wiki-pages) at the end for more info.
@@ -34,7 +44,7 @@ This will take some time, let unity run through its process. After a little whil
 
 ![HDRPWIzard](https://user-images.githubusercontent.com/65366947/88025706-82456c80-cae9-11ea-9761-799605b11945.png)
 
-# Fixing Our Project
+# Fixing Project
 
 At this point the map is still a ways out from being fully fixed in game, we need to make some more adjustments to fix the lighting in game. You may notice on loading in to `Unity 2019.3.15f1` that your map is invisible. We can use the HDRP Wizard to quickly fix a lot of the HDRP assets in our project for the new version. 
 
@@ -50,7 +60,7 @@ Before | After
 
 Our map should no longer be invisible in the editor. 
 
-# Fix Lighting
+# Fixing Lighting
 
 The final and most important step we'll be covering is going to be fixing the lighting in our project. If you were to compile and load your map now, you'd have a grey stone looking map. This is due to the realtime GI we used in 2018 no longer being supported in 2019. A quick before continuing:
 
