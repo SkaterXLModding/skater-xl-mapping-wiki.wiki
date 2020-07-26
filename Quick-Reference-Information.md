@@ -4,6 +4,7 @@
 - [Welcome](#welcome)
 - [Layers and Tags](#tags-and-layers)
 - [Map Previews](#map-previews)
+- [Map Titling](#map-titling)
 
 # Welcome
 
@@ -46,7 +47,7 @@ This is a short guide on how to create a map preview that will show in the main 
 2. Title the .png the exact same as the map
 3. You are done that was very easy
 
-## Naming Your Maps
+## Map Titling
 
 - Never use a full stop, or period, in the name of your map
   - ✔️  MyMapV1
