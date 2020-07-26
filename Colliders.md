@@ -62,13 +62,13 @@ In the inspector we see only a few variables to control with this collider type.
 
 The inspector for the `Sphere` is similar to the box. The primary difference being rather than `Size` we have radius, this one value drives the size of the sphere.
 
+![image](https://user-images.githubusercontent.com/65366947/88487562-17f25900-cf3b-11ea-86f1-e309da305bc9.png)
+
 ***
 
 - `Capsule`
 
 `Capsule` colliders function as a cylinder with round caps.
-
-![image](https://user-images.githubusercontent.com/65366947/88487562-17f25900-cf3b-11ea-86f1-e309da305bc9.png)
 
 The inspector panel for `Capsule` colliders is quite similar to `Sphere` and `Box` with a few slight differences. Much like `Sphere`, there is a `Radius` value. This adjusts the width of the collider along its circular axis. The `Height` value is how we adjust the size along its height axis. The `Direction` dropdown is what drives the orientation of the capsule's height axis.
 
