@@ -1,9 +1,13 @@
-# Here you can quickly find info that is commonly needed to refer back to in SXL mapping.
+# ![Header](https://user-images.githubusercontent.com/65366947/88485476-d22d9480-cf2a-11ea-895b-5c6acbd4de73.png)
 
 # Table of Contents
-
+- [Welcome](#welcome)
 - [Layers and Tags](#tags-and-layers)
 - [Map Previews](#map-previews)
+
+# Welcome
+
+This is a quick and easy source of information that is commonly needed to refer back to in map creation.
 
 ## Tags and Layers
 
@@ -47,6 +51,9 @@ This is a short guide on how to create a map preview that will show in the main 
 - Never use a full stop, or period, in the name of your map
   - ✔️  MyMapV1
   - ❌  MyMapV1.0
+- Don't use special characters like slashes or asterix in map names
+  - ✔️ MyMap - Location
+  - ❌ MyMap / Location
 - Add `by UserName` at the end to have it show the creator in the main menu screen
   - ✔️ MyMapV1 by UserName
   - ❌ MyMapV1 - Username
