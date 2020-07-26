@@ -94,7 +94,13 @@ Much like our other collider types, this can be set to `Is Trigger`, but only so
 
 ![image](https://user-images.githubusercontent.com/65366947/88487889-e7f88500-cf3d-11ea-8286-f27e65b7de77.png)
 
+***
 
+- `Terrain`
+
+A `Terrain` collider is automatically when creating a `Terrain` game object. It is an optimized type of `Mesh` collider intended for use on Unity `Terrain` objects only. If you'd like to learn more about using terrain, check [the manual](https://docs.unity3d.com/2018.4/Documentation/Manual/script-Terrain.html).
+
+![image](https://user-images.githubusercontent.com/65366947/88491109-6d3b6400-cf55-11ea-8ff8-dd23e679c882.png)
 
 # Related Wiki Pages
 
