@@ -40,6 +40,8 @@ Colliders come in a variety of shapes and types, and they function in various wa
 
 Primitive colliders in Unity 3D come in 3 forms: `Box`, `Capsule`, and `Sphere`. You can see the left 3 shapes in the above example images for visual examples of each of the primitive collider types.
 
+***
+
 - `Box`
 
 `Box` colliders are a simple rectangular prism. This shape can be adjusted along the 3 axes using the adjustment handles.
@@ -50,6 +52,8 @@ In the inspector we see only a few variables to control with this collider type.
 
 ![image](https://user-images.githubusercontent.com/65366947/88486742-c47d0c80-cf34-11ea-84c4-e07ba436ef60.png)
 
+***
+
 - `Sphere`
 
 `Sphere` colliders are exactly as they sound, a sphere. This collider can be scaled, but not distorted. 
@@ -57,6 +61,8 @@ In the inspector we see only a few variables to control with this collider type.
 ![image](https://user-images.githubusercontent.com/65366947/88487455-20965f80-cf3a-11ea-8586-277ca11d7ec0.png)
 
 The inspector for the `Sphere` is similar to the box. The primary difference being rather than `Size` we have radius, this one value drives the size of the sphere.
+
+***
 
 - `Capsule`
 
