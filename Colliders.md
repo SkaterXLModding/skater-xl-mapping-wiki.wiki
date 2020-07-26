@@ -17,13 +17,24 @@ This wiki page will cover collider types, when to use what, and the concept of g
 Before diving headlong into covering the details of colliders, it is first important to understand what is a collider. The collider component of a Unity game object is used to define the physical shape of a mesh for the purposes of physical collisions. The collider of a mesh does *not* to be an exact copy of the `Mesh Renderer` component, and a general approximation of the mesh shape will generally function just fine, and often better than a true 1:1 of the mesh. In comparison, a `Mesh Renderer` component is used to define the visual shape of a mesh, or what the player sees. To help visualize this, take a look at the example images below.
 
 Here we can see the mesh renderers of various shapes, this is what the player would see in game. With no colliders applied, these would essentially be ghost objects. Visible, but the player would not be able to physically interact with them.
+
 ![image](https://user-images.githubusercontent.com/65366947/88486045-9e08a280-cf2f-11ea-9b5d-0ede73349cbd.png)
 
 This example on the other hand, is a visual of the corresponding collider types to the shapes shown above. These game objects have the `Mesh Renderer` component disabled. The green outlines are only visible in the editor to visualize colliders during the creation process. If we were to leave these as they are and load into the game, we would see nothing, but still be able to bump into the physical objects.
+
 ![image](https://user-images.githubusercontent.com/65366947/88486024-77e30280-cf2f-11ea-8f42-4e2714894f3c.png)
 
 Here we can see the `Mesh Renderer`s overlapped with the their colliders. Again, the green outlines are editor only, and not visible in game. These objects would be both visible, and interactable in game.
+
 ![image](https://user-images.githubusercontent.com/65366947/88486067-e1631100-cf2f-11ea-9a96-075ca011e063.png)
+
+## Collider Types
+
+Colliders come in a variety of shapes and types, and they function in various ways. All colliders of any kind fit into one of two categories: primitive and nonprimitive. Primitive colliders, or basic colliders, are simple colliders that are the least processor intensive. Nonprimitive colliders are more complex shapes, and are far more processor intensive. As such, we as environment designers do our best to use primitive colliders whenever possible, to save on performance. Although the impact of using mostly nonprimitive colliders is negligible in small environments, it very quickly compounds on larger projects, and will eventually lead to serious loss of performance.
+
+### Primitive Colliders
+
+Primitive colliders in Unity 3D come in 3 forms: `Cube`, `Capsule`, and `Sphere`.
 
 # Related Wiki Pages
 
