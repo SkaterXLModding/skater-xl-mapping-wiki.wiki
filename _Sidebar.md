@@ -1,5 +1,1 @@
-Sidebar test
-I really dont know what this does?
-I need to figure it out lol
-
-Maybe i should put useful external links here?
+Please keep in mind that this wiki is constantly under development. If you are looking for something in particular, feel free to ask!
