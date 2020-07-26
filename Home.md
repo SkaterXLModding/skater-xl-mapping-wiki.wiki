@@ -1,3 +1,6 @@
+# ![Header](https://user-images.githubusercontent.com/65366947/88485106-66e2c300-cf28-11ea-96c9-9703c1d060c9.png)
+
+
 # Welcome
 
 Hello and welcome to the Skater XL map creation Wiki! Check out the list of documented pages to the right. Below under [Quick Links](#quick-links) you can find some of the most commonly used resources for mapping. If you have any further questions, please ask in the #map-creation channel in the [Skater XL Modding discord](https://discord.gg/CSMnUC6), or you can also ask in the [Modders Hangout discord](https://discord.gg/f9AACGF). 
@@ -35,3 +38,5 @@ Hello and welcome to the Skater XL map creation Wiki! Check out the list of docu
 # FAQ
 
 Nothing here yet, don't be afraid to ask!
+
+## [Back to Top](#)
