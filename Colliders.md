@@ -91,6 +91,7 @@ In the `Mesh Collider` component inspector we can see a variety of options and v
 ![image](https://user-images.githubusercontent.com/65366947/88487916-2c842080-cf3e-11ea-873b-0975976d1f76.png)
 
 > `Convex` colliders tend to be lower tri-count, which can improve reliability and performance
+
 Much like our other collider types, this can be set to `Is Trigger`, but only so long as it is also set to `Convex`. We are going to not cover `Cooking Options` in this guide, as it is not particularly relevant to SXL mapping, if you'd like to learn more on the topic take a look at [this unity manual](https://docs.unity3d.com/Manual/class-MeshCollider.html#cooking). The `Material` input in this case is just like the other collider types, allowing for a `Physic Material` to be used. Finally, the `Mesh` input, is where we can select what 3D mesh to be used to generate the collider. When adding a `Mesh Collider` component to a game object, it will attempt to use the `Mesh Renderer` reference mesh as the collider mesh by default. 
 
 ![image](https://user-images.githubusercontent.com/65366947/88487889-e7f88500-cf3d-11ea-8286-f27e65b7de77.png)
