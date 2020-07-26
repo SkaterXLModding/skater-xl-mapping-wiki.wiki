@@ -78,6 +78,18 @@ The inspector panel for `Capsule` colliders is quite similar to `Sphere` and `Bo
 
 Nonprimitive colliders in Unity 3D are: `Wheel`, `Terrain`, and `Mesh`. As environment designers, we commonly use `Mesh` and sometimes also `Terrain` colliders. We will not discuss `Wheel` colliders in this guide at all, but feel free to read up on them [here](https://docs.unity3d.com/Manual/class-WheelCollider.html). To see a visual example of a `Mesh` collider refer to the skater model in the above example images.
 
+***
+
+- `Mesh`
+
+`Mesh` colliders are the primary form of collision we as SXL mappers use in the Nonprimitive collider category.
+
+![image](https://user-images.githubusercontent.com/65366947/88487835-76b8d200-cf3d-11ea-8806-699af7c65c71.png)
+
+![image](https://user-images.githubusercontent.com/65366947/88487889-e7f88500-cf3d-11ea-8286-f27e65b7de77.png)
+
+![image](https://user-images.githubusercontent.com/65366947/88487916-2c842080-cf3e-11ea-873b-0975976d1f76.png)
+
 # Related Wiki Pages
 
 # External Information Sources
