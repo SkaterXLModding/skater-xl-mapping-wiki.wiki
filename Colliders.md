@@ -3,6 +3,10 @@
 # Table of Contents
 
 - [Welcome](#welcome)
+  - [Introduction](#introduction)
+  - [Collider Types](#collider-types)
+    - [Primitive Colliders](#primitive-colliders)
+    - [Nonprimitive Colliders](#nonprimitive-colliders)
 
 - [Related Wiki Pages](related-wiki-pages)
 
