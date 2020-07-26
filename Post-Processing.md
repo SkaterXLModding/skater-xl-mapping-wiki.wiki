@@ -39,7 +39,7 @@ Once that you get the desired look, you can bake your light, and start to turn o
 
 Then you could test Mode = Automatic in the Exposure in order to bring more light when the player enter in a dark section.
 
-I leave here this link that could be very useful: [Achieving High Fidelity Graphics for Games With the HDRP](https://youtu.be/yqCHiZrgKzs)
+I leave here this link that could be very useful: [Achieving High Fidelity Graphics for Games With the HDRP](https://youtu.be/yqCHiZrgKzs)"
 
 # Related Wiki Pages
 
