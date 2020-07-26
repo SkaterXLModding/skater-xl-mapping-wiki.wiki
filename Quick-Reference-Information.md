@@ -49,7 +49,7 @@ This is a short guide on how to create a map preview that will show in the main 
 
 ## Map Titling
 
-- Never use a full stop, or period, in the name of your map
+- Never use a full stop, comma, or other punctuation in the name of your map
   - ✔️  MyMapV1
   - ❌  MyMapV1.0
 - Don't use special characters like slashes or asterix in map names, use underscores and hyphens instead if needed
