@@ -86,9 +86,15 @@ Nonprimitive colliders in Unity 3D are: `Wheel`, `Terrain`, and `Mesh`. As envir
 
 ![image](https://user-images.githubusercontent.com/65366947/88487835-76b8d200-cf3d-11ea-8806-699af7c65c71.png)
 
-![image](https://user-images.githubusercontent.com/65366947/88487889-e7f88500-cf3d-11ea-8286-f27e65b7de77.png)
+In the `Mesh Collider` component inspector we can see a variety of options and variables. `Convex` is an option that can be enabled to remove gaps and concave shapes from the collider mesh. This can be useful at times, and is primarily used because normally two `Mesh` colliders can not collide with one another, so convex is used on one to allow them to interact. We can also use the `Convex` option to slightly simplify a mesh collider at times. This can help with clipping issues, by making the mesh more "solid", as well as slightly improve performance. Below is a visual of our mesh collider example set to `Convex`
 
 ![image](https://user-images.githubusercontent.com/65366947/88487916-2c842080-cf3e-11ea-873b-0975976d1f76.png)
+
+Much like our other collider types, this can be set to `Is Trigger`, but only so long as it is also set to `Convex`. We are going to not cover `Cooking Options` in this guide, as it is not particularly relevant to SXL mapping, if you'd like to learn more on the topic take a look at [this unity manual](https://docs.unity3d.com/Manual/class-MeshCollider.html#cooking). The `Material` input in this case is just like the other collider types, allowing for a `Physic Material` to be used. Finally, the `Mesh` input, is where we can select what 3D mesh to be used to generate the collider. When adding a `Mesh Collider` component to a game object, it will attempt to use the `Mesh Renderer` reference mesh as the collider mesh by default. 
+
+![image](https://user-images.githubusercontent.com/65366947/88487889-e7f88500-cf3d-11ea-8286-f27e65b7de77.png)
+
+
 
 # Related Wiki Pages
 
