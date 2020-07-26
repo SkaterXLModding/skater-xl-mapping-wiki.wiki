@@ -38,7 +38,21 @@ Colliders come in a variety of shapes and types, and they function in various wa
 
 ### Primitive Colliders
 
-Primitive colliders in Unity 3D come in 3 forms: `Cube`, `Capsule`, and `Sphere`.
+Primitive colliders in Unity 3D come in 3 forms: `Box`, `Capsule`, and `Sphere`. You can see the left 3 shapes in the above example images for visual examples of each of the primitive collider types.
+
+- `Box`
+
+`Box` colliders are a simple rectangular prism. This shape can be adjusted along the 3 axes using the adjustment handles.
+
+![image](https://user-images.githubusercontent.com/65366947/88486708-8b449c80-cf34-11ea-9b65-ed1ffbf948a9.png)
+
+In the inspector we see only a few variables to control with this collider type. The `Edit Collider` toggle button allows us to enable and disable the 3D viewport handles on the collider, which is how we can easily adjust the shape in 3D space. `Is Trigger` is a function of coding, allowing the user to make the `Box Collider` component operate as a space that when entered by another 3D shape, will trigger a script. We rarely use this in SXL map creation, although one way it could be utilized is by using multiple `Volumes` in a scene. For more information on the topic refer to the wiki page on [Post Processing(https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing). The `Material
+
+![image](https://user-images.githubusercontent.com/65366947/88486742-c47d0c80-cf34-11ea-84c4-e07ba436ef60.png)
+
+### Nonprimitive Colliders
+
+Nonprimitive colliders in Unity 3D are: `Wheel`, `Terrain`, and `Mesh`. As environment designers, we commonly use `Mesh` and sometimes also `Terrain` colliders. We will not discuss `Wheel` colliders in this guide at all, but feel free to read up on them [here](https://docs.unity3d.com/Manual/class-WheelCollider.html). To see a visual example of a `Mesh` collider refer to the skater model in the above example images.
 
 # Related Wiki Pages
 
