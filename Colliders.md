@@ -46,9 +46,27 @@ Primitive colliders in Unity 3D come in 3 forms: `Box`, `Capsule`, and `Sphere`.
 
 ![image](https://user-images.githubusercontent.com/65366947/88486708-8b449c80-cf34-11ea-9b65-ed1ffbf948a9.png)
 
-In the inspector we see only a few variables to control with this collider type. The `Edit Collider` toggle button allows us to enable and disable the 3D viewport handles on the collider, which is how we can easily adjust the shape in 3D space. `Is Trigger` is a function of coding, allowing the user to make the `Box Collider` component operate as a space that when entered by another 3D shape, will trigger a script. We rarely use this in SXL map creation, although one way it could be utilized is by using multiple `Volumes` in a scene. For more information on the topic refer to the wiki page on [Post Processing(https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing). The `Material
+In the inspector we see only a few variables to control with this collider type. The `Edit Collider` toggle button allows us to enable and disable the 3D viewport handles on the collider, which is how we can easily adjust the shape in 3D space. `Is Trigger` is a function of coding, allowing the user to make the `Box Collider` component operate as a space that when entered by another 3D shape, will trigger a script. We rarely use this in SXL map creation, although one way it could be utilized is by using multiple `Volumes` in a scene. For more information on the topic refer to the wiki page on [Post Processing](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Post-Processing). The `Material` input allows us to add a `Physic Material` that can be used to adjust the bounciness and friction values of the object. The `Center` values allow for moving the origin point of the collider around without moving the game object itself. Similar to the `Center`, the `Size` values allow for the adjustment of the size of the collider, without using the handles or scaling the game object.
 
 ![image](https://user-images.githubusercontent.com/65366947/88486742-c47d0c80-cf34-11ea-84c4-e07ba436ef60.png)
+
+- `Sphere`
+
+`Sphere` colliders are exactly as they sound, a sphere. This collider can be scaled, but not distorted. 
+
+![image](https://user-images.githubusercontent.com/65366947/88487455-20965f80-cf3a-11ea-8586-277ca11d7ec0.png)
+
+The inspector for the `Sphere` is similar to the box. The primary difference being rather than `Size` we have radius, this one value drives the size of the sphere.
+
+- `Capsule`
+
+`Capsule` colliders function as a cylinder with round caps.
+
+![image](https://user-images.githubusercontent.com/65366947/88487562-17f25900-cf3b-11ea-86f1-e309da305bc9.png)
+
+The inspector panel for `Capsule` colliders is quite similar to `Sphere` and `Box` with a few slight differences. Much like `Sphere`, there is a `Radius` value. This adjusts the width of the collider along its circular axis. The `Height` value is how we adjust the size along its height axis. The `Direction` dropdown is what drives the orientation of the capsule's height axis.
+
+![image](https://user-images.githubusercontent.com/65366947/88487605-93eca100-cf3b-11ea-8784-d6551fba51f8.png)
 
 ### Nonprimitive Colliders
 
