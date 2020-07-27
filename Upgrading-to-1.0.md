@@ -103,7 +103,7 @@ Now at the bottom of your lighting settings window you can click Generate Lighti
 # FAQ
 
 ### All my meshes are invisible in the editor?
-> Check the first step in [Fixing our Project](#fixing-our-project)
+> Check the first step in [Fixing Project](#fixing-project)
 
 ### Why is my map all grey?
 > Try turning up the intensity of your lights
