@@ -20,6 +20,8 @@ Occlusion culling is a computational process in which objects are hidden if they
 
 But, by baking occlusion culling, we can have it so that the sphere would no longer be rendered when it is being occluded. The concept can be expanded, tweaked, and capitalized upon for huge performance savings on maps of all sizes, and particularly large environments. If you have ever pushed the camera through the ground or a wall on a map, especially a map like Downtown LA, and noticed 90% of the environment vanish, you have seen first hand the effects of occlusion culling in action.
 
+It is also worth noting, that Unity Engine uses another culling type called Frostum Culling by default, and in combination occlusion culling when baked. Frostum culling simply unrenders things beyond the cone of vision a camera has. For more info on these forms of culling check the [Unity Manual](https://docs.unity3d.com/2018.4/Documentation/Manual/OcclusionCulling.html) on the topic.
+
 # Getting Started
 
 Base occlusion culling is actually quite simple to set up. A good first step is identifying all the meshes in your scene you will want to work with the culling. For SXL mapping purposes this generally means the majority of our meshes in the scene, or really anything that will not move in the scene. In other words, identify static meshes. In the example below, all the meshes besides the sphere, and the skater are organized as the static meshes.
@@ -42,7 +44,8 @@ Once the desired meshes have been marked static, it is as simple as coming to th
 
 ![image](https://user-images.githubusercontent.com/65366947/88646183-be447880-d079-11ea-843a-12b9c52de068.png)
 
-Once the data has finished baking, it can be easily visualized as well to understand further how the culling is functioning. By selecting the `Camera` object in the scene, it can be moved and otherwise manipulated through the scene as we view the culling working in realtime.
+Once the data has finished baking, it can be easily visualized as well to understand further how the culling is functioning. By selecting the `Camera` object in the scene, it can be moved and otherwise manipulated through the scene as we view the culling working in realtime. The images below show this, as the camera moves through the scene, you can see the effects of what it can see change what is being rendered in the scene.
 
-----|----
-![image](https://user-images.githubusercontent.com/65366947/88646707-314def00-d07a-11ea-9c9c-f67b77a344a3.png) | ![image](https://user-images.githubusercontent.com/65366947/88647042-80941f80-d07a-11ea-8045-f889ffc53883.png)
+![image](https://user-images.githubusercontent.com/65366947/88646707-314def00-d07a-11ea-9c9c-f67b77a344a3.png)
+
+![image](https://user-images.githubusercontent.com/65366947/88647042-80941f80-d07a-11ea-8045-f889ffc53883.png)
