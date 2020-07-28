@@ -30,4 +30,7 @@ Once the desired meshes have been organized or identified in some manner, select
 
 ![image](https://user-images.githubusercontent.com/65366947/88642225-12992980-d075-11ea-8616-df76897ff9ae.png)
 
+> Although all the inputs are marked as static in this example, only checking `Occludee Static` and `Occluder Static` are required for occlusion culling
+
+
 
