@@ -1,0 +1,33 @@
+# ![Header](https://user-images.githubusercontent.com/65366947/88634757-a5cd6180-d06b-11ea-9f2d-cf512171848e.png)
+
+# Table of Contents
+
+- [Welcome](#welcome)
+
+- [Related Wiki Pages](#related-wiki-pages)
+
+- [External Information Sources](#external-information-sources)
+
+# Welcome
+
+This guide will cover the fundamentals of setting up, adjusting, and utilizing occlusion culling to optimize larger maps. This not only a very common technique in all of game development, but is heavily used by the SXL developers themselves. Occlusion culling is not only a very powerful tool, but also surprisingly easy to set up and initialize on projects. With minimal effort, we can save very heavily on performance.
+
+# What is Occlusion Culling
+
+Occlusion culling is a computational process in which objects are hidden if they are no longer visible, due to being occluded by objects in the foreground. Take a look at the example below. From the viewpoint of the skater, the sphere is not visible. Despite this, the game engine will continue rendering that sphere. 
+
+![image](https://user-images.githubusercontent.com/65366947/88638143-edee8300-d06f-11ea-9896-a377a4e8889c.png)
+
+But, by baking occlusion culling, we can have it so that the sphere would no longer be rendered when it is being occluded. The concept can be expanded, tweaked, and capitalized upon for huge performance savings on maps of all sizes, and particularly large environments. If you have ever pushed the camera through the ground or a wall on a map, especially a map like Downtown LA, and noticed 90% of the environment vanish, you have seen first hand the effects of occlusion culling in action.
+
+# Getting Started
+
+Base occlusion culling is actually quite simple to set up. A good first step is identifying all the meshes in your scene you will want to work with the culling. For SXL mapping purposes this generally means the majority of our meshes in the scene, or really anything that will not move in the scene. In other words, identify static meshes. In the example below, all the meshes besides the sphere, and the skater are organized as the static meshes.
+
+![image](https://user-images.githubusercontent.com/65366947/88641451-18423f80-d074-11ea-9f0c-379e7a085305.png)
+
+Once the desired meshes have been organized or identified in some manner, select them (or their parent if possible) and mark as `Static`.
+
+![image](https://user-images.githubusercontent.com/65366947/88642225-12992980-d075-11ea-8616-df76897ff9ae.png)
+
+
