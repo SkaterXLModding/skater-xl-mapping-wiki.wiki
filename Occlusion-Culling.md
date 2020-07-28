@@ -32,5 +32,17 @@ Once the desired meshes have been organized or identified in some manner, select
 
 > Although all the inputs are marked as static in this example, only checking `Occludee Static` and `Occluder Static` are required for occlusion culling
 
+Going forward, the `Occlusion Culling` tab is going to be required. Open it up by navigating to `Window > Rendering > Occlusion Culling`
 
+![image](https://user-images.githubusercontent.com/65366947/88644217-918f6180-d077-11ea-899d-4660652a9830.png)
 
+# Basic Occlusion Culling
+
+Once the desired meshes have been marked static, it is as simple as coming to the `Occlusion Culling` tab, and pressing the `Bake` button at the bottom.
+
+![image](https://user-images.githubusercontent.com/65366947/88646183-be447880-d079-11ea-843a-12b9c52de068.png)
+
+Once the data has finished baking, it can be easily visualized as well to understand further how the culling is functioning. By selecting the `Camera` object in the scene, it can be moved and otherwise manipulated through the scene as we view the culling working in realtime.
+
+----|----
+![image](https://user-images.githubusercontent.com/65366947/88646707-314def00-d07a-11ea-9c9c-f67b77a344a3.png) | ![image](https://user-images.githubusercontent.com/65366947/88647042-80941f80-d07a-11ea-8045-f889ffc53883.png)
