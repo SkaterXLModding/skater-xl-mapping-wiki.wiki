@@ -162,7 +162,6 @@ Expand the categories for Layers and Tags, and add new ones using the following 
 
 Layer # | Layer Name
 --------|-------
-10 | PostProcessing
 12 | Grindable
 16 | Coping
 
