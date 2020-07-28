@@ -104,6 +104,18 @@ A `Terrain` collider is automatically generated when creating a `Terrain` game o
 
 ![image](https://user-images.githubusercontent.com/65366947/88491109-6d3b6400-cf55-11ea-8ff8-dd23e679c882.png)
 
+## Optimization
+
+### Multiple Primitives
+
+A core concept as a mapper is to optimize collider usage. Using primitive colliders whenever possible is very important, as it can greatly improve performance on larger projects with a high collider count. It is a very valid technique to use multiple primitive colliders, in stead of using one mesh collider. This is a very useful technique in a lot of cases. For instance buildings, cars, and props that don't necessarily need the collider to be a 100% accurate representation. Such cases can use a collider approximation rather than a truly accurate collider. The example below is a visual example of this concept. If we wanted the skater model that we use as a reference to be an object with collision, it is very easy to approximate the mesh for collision purposes. On the left is the model with a mesh collider applied. The model itself has roughly 1.7k triangles, each one of these adds to computational time for the end user of the game environment. On the right; however, we have approximated the mesh with 2 capsule colliders. At the scale of the skater model, and for the purposes of simply being something the skater can bump into in game, these simple capsules will essentially give the player the exact same result and feel as the mesh collider. However we are saving substantially on performance, as we are not using 1.7k tri's worth of mesh collider processing power.
+
+![image](https://user-images.githubusercontent.com/65366947/88620979-2c764480-d054-11ea-923f-a916a05ecc8a.png)
+
+### Grinds
+
+Another key time to use `Primitive` colliders as much as possible is when creating grinds. Beyond just the performance increases this can have, it will also produce more reliable grinding surface. Rails for instance, can have clipping issues with mesh colliders, where the board pushes through the rail when popping out. Using a capsule collider, or multiple, in stead will result in a far more stable surface with much less clipping. Even with capsule colliders, it is still recommended to keep a capsule thickness of over .03 to prevent clipping issues. Anything thinner may result in unstable grinding conditions.
+
 # Related Wiki Pages
 
 # External Information Sources
