@@ -4,6 +4,8 @@
 
   - [Installation](#installation)
 
+- [FAQ](#faq)
+
 - [Related Wiki Pages](#related-wiki-pages)
 
 - [External Information Sources](#external-information-sources)
@@ -33,3 +35,9 @@ Next, click the `+` dropdown in the top left corner of the Package Manager windo
 Paste this URL: `https://github.com/billowper/SXL-Map-Tools.git`
 
 Now simply wait for the package to finish installing.
+
+# FAQ
+
+### How do I add coping with Bill's Tools?
+
+> As of the current SXL version, v1.0.1.2, there is no way to create coping grinds without Dreamteck. This is due to a core function of the map importer code, and there is no known workaround.
