@@ -17,3 +17,19 @@ This guide will serve as a detailed documentation source for, as well as offerin
 1. Bill's Tools simply semi-automate the Hondunes spline method. Although widely considered a different spline method, the rules of Hondunes still apply when working with this tool suite.
 
 ## Installation
+
+Installation of the SXL Map Tools package is quite straight forward. Before moving forward on installing the tool pack into an existing project, it is worth noting that there is a [template project](https://github.com/billowper/SXL-Template-Project) available. This comes with all layers, tags, and the full tool suite installed without the need for the user to set any of it up. If you are starting a new project, it is *highly* recommended to use this template as long as you want to use the SXL Map Tools package. 
+
+Before installing the package, install [Git](https://git-scm.com/downloads) for your appropriate OS. Git is an open source version control system, that you should already have installed for [versioning your project].
+
+To begin installation in Unity, go to `Window > Package Manager`
+
+![image](https://user-images.githubusercontent.com/65366947/89214085-05030880-d57b-11ea-9f84-6a7e38f5d3f8.png)
+
+Next, click the `+` dropdown in the top left corner of the Package Manager window and select `Add package from GIT URL`
+
+![image](https://user-images.githubusercontent.com/65366947/89214508-ca4da000-d57b-11ea-8778-6ac4f5005493.png)
+
+Paste this URL: `https://github.com/billowper/SXL-Map-Tools.git`
+
+Now simply wait for the package to finish installing.
