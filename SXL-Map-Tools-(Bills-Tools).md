@@ -4,6 +4,8 @@
 
   - [Installation](#installation)
 
+  - [Overview](#overview)
+
 - [FAQ](#faq)
 
 - [Related Wiki Pages](#related-wiki-pages)
