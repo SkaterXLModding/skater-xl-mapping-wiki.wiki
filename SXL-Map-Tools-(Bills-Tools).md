@@ -2,6 +2,8 @@
 
 - [Welcome](#welcome)
 
+  - [Installation](#installation)
+
 - [Related Wiki Pages](#related-wiki-pages)
 
 - [External Information Sources](#external-information-sources)
@@ -13,3 +15,5 @@ This guide will serve as a detailed documentation source for, as well as offerin
 1. It is constantly under development. Just like most other things SXL modding related, these tools are a volunteer project and always evolving. Remember to keep an eye out for updates. We will try to keep this wiki fully updated as often as possible, but it is likely that the documentation here may lag behind by a few days.
 
 1. Bill's Tools simply semi-automate the Hondunes spline method. Although widely considered a different spline method, the rules of Hondunes still apply when working with this tool suite.
+
+## Installation
