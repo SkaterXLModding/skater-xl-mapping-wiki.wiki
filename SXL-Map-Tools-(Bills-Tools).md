@@ -48,6 +48,10 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 ![image](https://user-images.githubusercontent.com/65366947/89322489-1f032080-d639-11ea-8a84-4225bdc3efb6.png)
 
+`Quick Export` - This option allows for an easy export, the tool will automatically prep the currently active scene before exporting it, using the current export settings.
+
+`Test Export Process` - Runs the functions to relocate spline objects to their required hierarchy 
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
