@@ -54,6 +54,10 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 `Add Grind Surface` / `Shift + G` - Adds a `Grind Surface` component to the selected object
 
+`Tools Window` - Opens the full SXL Map Tools window. Recommended to open this and attach it somewhere in your editor
+
+`Place Player Scale Reference at Cursor` / `Ctrl + G` - Places an editor only scale reference at the current location of mouse cursor. Use the hotkey for this
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
