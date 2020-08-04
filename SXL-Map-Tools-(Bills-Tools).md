@@ -52,6 +52,8 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 `Test Export Process` - Runs the functions to relocate spline objects to their required hierarchy 
 
+`Add Grind Surface` / `Shift + G` - Adds a `Grind Surface` component to the selected object
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
