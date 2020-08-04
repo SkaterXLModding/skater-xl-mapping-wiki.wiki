@@ -113,3 +113,11 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 ## UI Scale Issue
 
 If you can not see the UI elements in the 3D scene view, it is due to the Unity UI auto scaling. This is most common on high resolution displays. There is a fix, although it could have some interesting side effects related to your project UI scale.
+
+Navigate to the `Edit > Preferences` tab at the top of your screen
+
+![image](https://user-images.githubusercontent.com/65366947/89355571-8dafa080-d670-11ea-864b-2586916e41a9.png)
+
+In `Preferences`, go to the `UI Scaling` tab. Disable `Use default desktop setting` and set the custom scaling value to 100% from the dropdown. Upon restarting Unity, your UI should be rescaled and the missing and misaligned gizmos will be fixed.
+
+![image](https://user-images.githubusercontent.com/65366947/89356671-3d860d80-d673-11ea-874b-122732ecfa5c.png)
