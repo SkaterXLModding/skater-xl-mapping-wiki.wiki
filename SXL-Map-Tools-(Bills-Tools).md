@@ -48,7 +48,9 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 ![image](https://user-images.githubusercontent.com/65366947/89322489-1f032080-d639-11ea-8a84-4225bdc3efb6.png)
 
-`Quick Export` - This option allows for an easy export, the tool will automatically prep the currently active scene before exporting it, using the current export settings.
+`Quick Export` - This option allows for an easy export, the tool will automatically prep the currently active scene before exporting it, using the default export settings
+
+> Note: SXL Map Tools export automatically transfers the exported map file to the Maps folder
 
 `Test Export Process` - Runs the functions to relocate spline objects to their required hierarchy 
 
@@ -57,6 +59,38 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 `Tools Window` - Opens the full SXL Map Tools window. Recommended to open this and attach it somewhere in your editor
 
 `Place Player Scale Reference at Cursor` / `Ctrl + G` - Places an editor only scale reference at the current location of mouse cursor. Use the hotkey for this
+
+***
+
+### SXL Maps Tools Window
+
+#### Tools
+
+`Use Version Numbering` - With this function enabled, each time you export a scene, it will increase in version number by one, this is attached at the end of the scene as `SceneName V#`
+
+`Override Name` - Override the name of the exported map file
+
+`Version Number` - Current version number of the active scene
+
+`Run Game After Export` - Once completed exporting, SXL will launch automatically 
+
+`Export Map` - Export the currently selected scene using the applied export settings
+
+> Note: SXL Map Tools export automatically transfers the exported map file to the Maps folder
+
+`Open Maps Folder` - Opens your Maps folder in windows explorer
+
+> Note: All functions related to the Maps folder only work if your Maps folder is in the default location
+
+`Run SkaterXL` - Runs your SXL application
+
+`Delete Previous Versions` - Clears previous versions of the current scene map files from the Maps folder
+
+`Reset Version Number` - Sets `Version Number` value back to 1
+
+`
+
+![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
 
 # FAQ
 
