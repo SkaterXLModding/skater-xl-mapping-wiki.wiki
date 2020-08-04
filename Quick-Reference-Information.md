@@ -39,6 +39,12 @@ Tag # | Tag Name
 13| AutoPumpAndRevert_Concrete
 14| Surface_Grass
 
+### Tag Preset
+
+If not using a template project, you can save time from entering all the tags manually by using a tag preset. Go to the [preset stored here](https://raw.githubusercontent.com/SkaterXLModding/skater-xl-mapping-wiki/master/Resources/SXLTags.preset), press `Ctrl` + `A` to select all, then copy the text. Next go to your Unity project in your windows explorer and create a new text file (can be titled anything). Next go `File > Save As`, and save the project as `FileName.preset`. Now go to your tags window in the Unity project. Click the presets button, and load the preset you've created.
+
+![image](https://user-images.githubusercontent.com/65366947/89252790-9ef4a080-d5cf-11ea-98ee-218ad92e45fb.png)
+
 ## Map Previews
 
 This is a short guide on how to create a map preview that will show in the main menu. 
