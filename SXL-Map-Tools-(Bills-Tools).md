@@ -6,7 +6,13 @@
 
   - [Overview](#overview)
 
+    - [Top Bar](#top-bar)
+
+    - [SXL Map Tools Window](#sxl-map-tools-window)
+
 - [FAQ](#faq)
+
+- [Known Bugs](#known-bugs)
 
 - [Related Wiki Pages](#related-wiki-pages)
 
@@ -97,3 +103,13 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 ### How do I add coping with Bill's Tools?
 
 > As of the current SXL version, v1.0.1.2, there is no way to create coping grinds without Dreamteck. This is due to a core function of the map importer code, and there is no known workaround.
+
+### I don't see any Scene View UI elements
+
+> Refer to the [UI Scale Issue](#ui-scale-issue) section of [Known Bugs](#known-bugs)
+
+# Known Bugs
+
+## UI Scale Issue
+
+If you can not see the UI elements in the 3D scene view, it is due to the Unity UI auto scaling. This is most common on high resolution displays. There is a fix, although it could have some interesting side effects related to your project UI scale.
