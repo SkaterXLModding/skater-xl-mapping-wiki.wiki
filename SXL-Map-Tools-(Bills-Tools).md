@@ -18,7 +18,7 @@ This guide will serve as a detailed documentation source for, as well as offerin
 
 1. It is constantly under development. Just like most other things SXL modding related, these tools are a volunteer project and always evolving. Remember to keep an eye out for updates. We will try to keep this wiki fully updated as often as possible, but it is likely that the documentation here may lag behind by a few days.
 
-1. Bill's Tools simply semi-automate the Hondunes spline method. Although widely considered a different spline method, the rules of Hondunes still apply when working with this tool suite.
+1. Bill's Tools splines simply semi-automate the Hondunes spline method. Although widely considered a different spline method, the rules of Hondunes still apply when working with this tool suite.
 
 ## Installation
 
@@ -40,7 +40,13 @@ Now simply wait for the package to finish installing.
 
 ## Overview
 
-Very quickly, we will take a look at the over all parts and pieces that this tool suite is comprised of, what it offers mappers, and giving a brief overview of an efficient workflow with the SXL Map Tools.
+Very quickly, we will take a look at the over all parts and pieces that this tool suite is comprised of, what it offers mappers, and giving a brief overview of an efficient workflow with the SXL Map Tools. Although most commonly used for its efficient spline construction workflow, it offers a handful of other functionalities which all mappers can take advantage of. Due to this versatility of the tool, it is recommended to use on all SXL projects.
+
+### Top Bar
+
+Once the plugin has been installed, a new tab will appear in the top bar called `SXL`, this is where the tools menu can be found.
+
+![image](https://user-images.githubusercontent.com/65366947/89322489-1f032080-d639-11ea-8a84-4225bdc3efb6.png)
 
 # FAQ
 
