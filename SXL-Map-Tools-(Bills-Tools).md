@@ -158,6 +158,8 @@ The `Grind Surface` component is the parent component that is used to generate a
 
 ![image](https://user-images.githubusercontent.com/65366947/89454285-5646ff80-d715-11ea-9caf-d36360f18f5f.png)
 
+#### Splines
+
 `Add GrindSpline` - Creates a child GrindSpline object with the `Grind Spline (Script)` component applied
 
 `Draw GrindSplines` - Enable spline drawing in the 3D Scene viewer
@@ -166,6 +168,19 @@ The `Grind Surface` component is the parent component that is used to generate a
   - `V`: Toggle Vertex Snapping
   - `Space`: Confirm
   - `Esc`: Cancel Drawing
+
+*Default Spline Settings*
+
+`Surface Type` - Sets the surface type of the spline, determining the sound made when grinded. Can be `Concrete` or `Metal`
+
+`Is Round` - Sets the grind to being `Round` type, this determines if the map importer will generate a capsule or box collider
+> Don't overthink the logistics of this setting
+
+`Generate All Colliders` - Generates all colliders for created splines parented to this surface
+
+`Generate All Colliders (Use Generation Settings)` - Generates all colliders for created splines parented to this surface using the values set in [GrindSplineGeneration](#grindspline-generation-experimental)
+
+#### GrindSpline Generation (Experimental)
 
 # FAQ
 
