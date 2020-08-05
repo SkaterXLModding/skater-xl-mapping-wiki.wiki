@@ -97,7 +97,7 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 #### Settings
 
-**Grind Spline Generation**
+*Grind Spline Generation*
 
 `AutoUpdateColliders` - Automatically updates colliders on value changes
 > Note: Does not appear to be working currently, might be bugged (or the guide writer doesn't know how to use it)
@@ -105,8 +105,33 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 `Draw Generation Debug` - When using `GrindSpline Generation (Experimental)`, shows debug gizmos as visuals for how the code is identifying normals of the object being used
 > Note: These gizmos auto-hide if the mouse cursor is moved
 
-**Default Surface Settings**
+*Default Surface Settings*
 
+These settings are the preferences for `GrindSpline Generation (Experimental)`
+
+`Is Edge` - Used for collider generation as to whether the spline points are placed on the edge or not. If disabled, the collider will be centered on the spline. If enabled, the collider will generate with an edge along the spline
+
+`Auto Edge Alignment` - If `Is Edge` is true, then this will be called to use code to detect which edge of the collider to align with the spline
+
+`Collider Type` - Colliders can be generated with `Box` or `Capsule` primitives
+
+*Grindable Vertex Settings*
+
+These are values the `GrindSpline Generation (Experimental)` function uses to determine how splines will be auto-generated. Use at your own risk!
+
+`PointTestOffset` -
+
+`PointTestRadius` -
+
+`MaxHorizontalAngle` - Maximum angle along the horizontal axis the generator will spline along before creating a separate spline
+> Note: For a visual of how this works, set this value over `90` on a box when generating splines to create one long spline, then lower it below `90` to generate separate splines
+
+`MaxSlope` - Maximum angle along an edge the generator will spline before stopping. 
+> IE: Useful for controlling generation on steep kinks or wallie edges. Setting value of >`90` can have unpredictable results
+
+`MinVertexDistance` - Minimum distance between vertices the generator will use for generating spline points. If two vertices are nearer than this value, only 1 will be used for splining
+
+`SkipExternalCollisionCheck` -
 
 ![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
 
