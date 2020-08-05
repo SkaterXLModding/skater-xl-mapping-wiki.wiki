@@ -10,6 +10,8 @@
 
     - [SXL Map Tools Window](#sxl-map-tools-window)
 
+  - [Spline Creation](#spline-creation)
+
 - [FAQ](#faq)
 
 - [Known Bugs](#known-bugs)
@@ -70,6 +72,8 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 ***
 
 ### SXL Map Tools Window
+
+![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
 
 #### Tools
 
@@ -133,7 +137,20 @@ These are values the `GrindSpline Generation (Experimental)` function uses to de
 
 `SkipExternalCollisionCheck` -
 
-![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
+## Spline Creation
+
+The most popular function of SXL Map Tools is the ability to easily generate Hondunes style splines in a more user friendly manner. The tool suite handles point placement, collider generation, and hierarchy organization all for the user. 
+
+### Spline Basics
+
+To familiarize oneself with the workflow involved, it is recommended to start by doing a very basic spline, on a flat box feature. 
+> Note: Simple boxes and hubbas can actually use the `GrindSpline Generation (Experimental)` auto-spline function quite effectively, but for the sake of learning it is best to practice the manual method here
+
+![image](https://user-images.githubusercontent.com/65366947/89451564-45948a80-d711-11ea-8a17-deca6a76517d.png)
+
+Select the desired object. In the inspector, select `Add Component`, search for *grind*, and select `GrindSurface`
+
+![image](https://user-images.githubusercontent.com/65366947/89451792-94dabb00-d711-11ea-8e80-2d764e11a4de.png)
 
 # FAQ
 
