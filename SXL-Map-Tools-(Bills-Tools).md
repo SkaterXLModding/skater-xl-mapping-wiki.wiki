@@ -145,13 +145,13 @@ These are values the `GrindSpline Generation (Experimental)` function uses to de
 
 ### Components
 
-#### Grind Surface (Script)
+#### Grind Surface
 
 The `Grind Surface` component is the parent component that is used to generate and control child splines. 
 
 ![image](https://user-images.githubusercontent.com/65366947/89454285-5646ff80-d715-11ea-9caf-d36360f18f5f.png)
 
-#### Splines
+##### Splines
 
 `Add GrindSpline` - Creates a child GrindSpline object with the `Grind Spline (Script)` component applied
 
@@ -177,7 +177,7 @@ The `Grind Surface` component is the parent component that is used to generate a
 
 Beneath this, you can see each parented spline, generate colliders for them individually, and click them to highlight the corresponding object in the hierarchy.
 
-#### GrindSpline Generation (Experimental)
+##### GrindSpline Generation (Experimental)
 
 `Collider Type` - Determines generated spline collider shape. Can be `Box` or `Capsule` primitives
 
@@ -201,6 +201,10 @@ Beneath this, you can see each parented spline, generate colliders for them indi
 
 `Generate Splines` - Automatically generates all splines for the selected surface
 > **Warning**: This is an experimental function and is *only* recommended on simple objects. Does not work well on rails, and will certainly crash Unity on complex surfaces
+
+#### Grind Spline
+
+![image](https://user-images.githubusercontent.com/65366947/89457555-66ada900-d71a-11ea-94ee-1d265648d121.png)
 
 ## Spline Creation
 
