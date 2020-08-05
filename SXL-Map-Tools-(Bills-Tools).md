@@ -221,6 +221,16 @@ Select the desired object. In the inspector, select `Add Component`, search for 
 
 ![image](https://user-images.githubusercontent.com/65366947/89451792-94dabb00-d711-11ea-8e80-2d764e11a4de.png)
 
+Select `Draw GrindSplines`. Highlight the 3D scene viewport as the active window (you can do this by adjusting the view). Next press `V` to enable vertex snapping. Now we can simply `Shift` left click to place points on vertices of the model. Once points are place appropriately for one edge spline, press `Space` to complete the spline. A blue line with gizmos will indicate the placed spline.
+
+![image](https://user-images.githubusercontent.com/65366947/89460795-bb9fee00-d71f-11ea-830f-90e9675b1624.png)
+
+After completing the spline with `Space`, you can begin placing the next spline along another edge without exiting the draw mode. This allows the user to very quickly place all the splines required for an object. In this case, we will just place a spline along each edge of the box.
+
+![image](https://user-images.githubusercontent.com/65366947/89465195-8b0f8280-d726-11ea-9df7-2d2318bc85ce.png)
+
+Once all desired splines have been placed, press `Esc` to exit draw mode. Clicking `Generate All Colliders` will create the colliders aligned with the splines. By default, the colliders will not be edge based, so we must do one of two things: change the collider settings per spline, or using the surface collider settings. On a simple object like this box we can simply check the `Is Edge` and `Auto Detect Edge Alignment`, then use the `Generate All Colliders (Use Generation Settings)` to generate new colliders using the settings specified.
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
