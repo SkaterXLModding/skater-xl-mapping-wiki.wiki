@@ -97,6 +97,8 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 #### Settings
 
+These settings are the preferences for `GrindSpline Generation (Experimental)`
+
 *Grind Spline Generation*
 
 `AutoUpdateColliders` - Automatically updates colliders on value changes
@@ -106,8 +108,6 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 > Note: These gizmos auto-hide if the mouse cursor is moved
 
 *Default Surface Settings*
-
-These settings are the preferences for `GrindSpline Generation (Experimental)`
 
 `Is Edge` - Used for collider generation as to whether the spline points are placed on the edge or not. If disabled, the collider will be centered on the spline. If enabled, the collider will generate with an edge along the spline
 
