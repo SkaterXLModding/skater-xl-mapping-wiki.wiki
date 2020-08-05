@@ -152,6 +152,21 @@ Select the desired object. In the inspector, select `Add Component`, search for 
 
 ![image](https://user-images.githubusercontent.com/65366947/89451792-94dabb00-d711-11ea-8e80-2d764e11a4de.png)
 
+#### Grind Surface (Script)
+
+The `Grind Surface` component is the parent component that is used to generate and control child splines. 
+
+![image](https://user-images.githubusercontent.com/65366947/89454285-5646ff80-d715-11ea-9caf-d36360f18f5f.png)
+
+`Add GrindSpline` - Creates a child GrindSpline object with the `Grind Spline (Script)` component applied
+
+`Draw GrindSplines` - Enable spline drawing in the 3D Scene viewer
+> 3D Scene Viewer Spline Drawing Controls
+  - `Shift`+`LMB`: Place Point
+  - `V`: Toggle Vertex Snapping
+  - `Space`: Confirm
+  - `Esc`: Cancel Drawing
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
