@@ -95,11 +95,17 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 `Reset Version Number` - Sets `Version Number` value back to 1
 
-### Settings
+#### Settings
+
+**Grind Spline Generation**
 
 `AutoUpdateColliders` - Automatically updates colliders on value changes
 > Note: Does not appear to be working currently, might be bugged (or the guide writer doesn't know how to use it)
 
+`Draw Generation Debug` - When using `GrindSpline Generation (Experimental)`, shows debug gizmos as visuals for how the code is identifying normals of the object being used
+> Note: These gizmos auto-hide if the mouse cursor is moved
+
+**Default Surface Settings**
 
 
 ![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
