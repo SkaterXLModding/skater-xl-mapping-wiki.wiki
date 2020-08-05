@@ -69,7 +69,7 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 ***
 
-### SXL Maps Tools Window
+### SXL Map Tools Window
 
 #### Tools
 
