@@ -180,7 +180,34 @@ The `Grind Surface` component is the parent component that is used to generate a
 
 `Generate All Colliders (Use Generation Settings)` - Generates all colliders for created splines parented to this surface using the values set in [GrindSplineGeneration](#grindspline-generation-experimental)
 
+`Destroy All & Reset` - Destroys all parented spline objects and resets the surface
+
+Beneath this, you can see each parented spline, generate colliders for them individually, and click them to highlight the corresponding object in the hierarchy.
+
 #### GrindSpline Generation (Experimental)
+
+`Collider Type` - Determines generated spline collider shape. Can be `Box` or `Capsule` primitives
+
+> Box settings
+
+`Width` - Width of generated colliders 
+
+`Depth` - Depth of generated colliders
+
+> Capsule settings
+
+`Radius` - Radius of generated colliders
+
+`Is Edge` - Used for collider generation as to whether the spline points are placed on the edge or not. If disabled, the collider will be centered on the spline. If enabled, the collider will generate with an edge along the spline. In the case of capsules, the capsules top "edge" will run along the spline if set to true
+
+`Auto Detect Edge Alignment` - If `Is Edge` is true, then this will be called to use code to detect which edge of the collider to align with the spline
+
+`Layer Mask` -
+
+`Flip Edge` - Inverts the edge selected by the generation to use for colliders. Does not work with `Auto Detect Edge Aligntment` enabled
+
+`Generate Splines` - Automatically generates all splines for the selected surface
+> **Warning**: This is an experimental function and is *only* recommended on simple objects. Does not work well on rails, and will certainly crash Unity on complex surfaces
 
 # FAQ
 
