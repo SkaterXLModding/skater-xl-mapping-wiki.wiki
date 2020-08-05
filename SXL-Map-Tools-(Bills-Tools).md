@@ -61,6 +61,7 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 `Test Export Process` - Runs the functions to relocate spline objects to their required hierarchy 
 
 `Add Grind Surface` / `Shift + G` - Adds a `Grind Surface` component to the selected object
+> Note: Currently, using this function also auto-gens splines, do not use this on complex objects!
 
 `Tools Window` - Opens the full SXL Map Tools window. Recommended to open this and attach it somewhere in your editor
 
@@ -94,7 +95,12 @@ Once the plugin has been installed, a new tab will appear in the top bar called 
 
 `Reset Version Number` - Sets `Version Number` value back to 1
 
-`
+### Settings
+
+`AutoUpdateColliders` - Automatically updates colliders on value changes
+> Note: Does not appear to be working currently, might be bugged (or the guide writer doesn't know how to use it)
+
+
 
 ![image](https://user-images.githubusercontent.com/65366947/89327213-6c36c080-d640-11ea-9f0c-856243aba375.png)
 
