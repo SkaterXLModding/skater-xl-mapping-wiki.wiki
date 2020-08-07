@@ -231,6 +231,10 @@ After completing the spline with `Space`, you can begin placing the next spline 
 
 Once all desired splines have been placed, press `Esc` to exit draw mode. Clicking `Generate All Colliders` will create the colliders aligned with the splines. By default, the colliders will not be edge based, so we must do one of two things: change the collider settings per spline, or using the surface collider settings. On a simple object like this box we can simply check the `Is Edge` and `Auto Detect Edge Alignment`, then use the `Generate All Colliders (Use Generation Settings)` to generate new colliders using the settings specified.
 
+# Important Notes
+
+- As of the current build of SXL, the map importer automatically generates spline colliders for Hondunes style splines (which this tool utilizes). This means that if you create your own colliders, the game will overlap another collider over them. Which can lead to "lazy" style grind animations. As of the current date there is no known reliable solution to the bug other than not generating your own colliders.
+
 # FAQ
 
 ### How do I add coping with Bill's Tools?
