@@ -52,7 +52,7 @@ Another tip when using Dreamteck, is to adjust user preferences before starting 
 
 The first step to creating a spline with Dreamteck, as with any spline method, is to have your collider base setup. In this specific example I'm using a basic custom mesh for a kinked hubba. We will briefly touch on using multiple primitive colliders in this guide as well. If you'd like to learn more about collider types and their pros and cons, check the [Colliders](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Colliders) wiki page.
 
-We will start by setting the collider object to the `Grindable` (or `Coping` if desired) layer, as well as tagging it with the appropriate sound tag. The appropriate tags are `Wood`, `Concrete`, and `Metal`
+We will start by setting the collider object to the `Grindable` (or `Coping` if desired) layer, as well as tagging it with the appropriate sound tag. The appropriate tags are `Wood`, `Grind_Concrete`, and `Grind_Metal`
 
 > Don't remember all the tags and layers you need in your project? Check [here](https://github.com/SqueegeeDino/skaterxl-mapping-wiki/wiki/Quick-Reference-Information#tags-and-layers)
 
