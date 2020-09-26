@@ -23,7 +23,7 @@ To set up any scripts for mapping, we need to install Visual Studio, which can [
 
 ![image](https://user-images.githubusercontent.com/65366947/94349637-4227cc00-fffb-11ea-9cfd-005e567faf82.png) 
 
-## Creating a basic script
+## Setting Up the VS Project
 
 Once VS is installed, create a new project
 
@@ -47,4 +47,19 @@ Click the `Browse` button, and navigate to your SXL install folder. Then go to `
 ![image](https://user-images.githubusercontent.com/65366947/94350083-81f0b280-ffff-11ea-82b1-b9b9022c5b4d.png)
 > You can also reference the DLLs directly from where your Unity is installed as well, but I find it best to reference the exact same files that SXL is referencing. This can help in case the game updates what engine version it uses.
 
-For this simple script, all we need to reference is `UnityEngine.dll` and `UnityEngine.CoreModule.dll`. It is likely that with more complex scripts, you will need to reference other Unity API. Please refer to the [Unity Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.core@7.3/api/index.html) for more API information.
+For this simple script, all we need to reference is `UnityEngine.dll`, `UnityEngine.CoreModule.dll`, and `UnityEngine.InputLegacyModule`. It is likely that with more complex scripts, you will need to reference other Unity API. Please refer to the [Unity Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.core@7.3/api/index.html) for more API information.
+
+![image](https://user-images.githubusercontent.com/65366947/94350204-dfd1ca00-0000-11eb-9dc0-b3e0a5156048.png)
+> It is generally bad practice, and bloats our project, to go through referencing everything in sight. We recommend only referencing what is needed
+
+Next we can set up our build settings to build straight to the Unity project when we are ready. In the top bar open the `Project` dropdown, then at the bottom select `[ProjectName] Properties`. In the `Build` tab, change the `Configuration` to `Release`. Then set the `Output Path` to the desired location in your Unity project.
+
+![image](https://user-images.githubusercontent.com/65366947/94350282-9f268080-0001-11eb-912b-700040352154.png)
+
+## Creating a Basic Script
+
+Our script is going to be called `MenuManager`, so lets go ahead and rename the class on the right to reflect that.
+
+![image](https://user-images.githubusercontent.com/65366947/94350249-51aa1380-0001-11eb-8c78-fb701ad31d5f.png)
+> You can create a new class (or script to be compiled into our DLL by going to `Project > Add Class`
+
