@@ -115,3 +115,5 @@ public class MenuManager : MonoBehaviour
     }
 }
 ```
+> This is not a C# or coding in Unity lesson. To learn more about writing more complex scripts for your maps, google it
+
