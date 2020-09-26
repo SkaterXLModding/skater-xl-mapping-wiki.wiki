@@ -74,8 +74,8 @@ using UnityEngine;
 
 public class MenuManager : MonoBehaviour
 {
+    // This creates an input field in our component where you add your menu GameObject to toggle on and off
     public GameObject optionsMenu;
-    bool cursorShow = false;
 
     // At step zero, disable the optionsMenu and hide the mouse cursor
     private void Awake()
@@ -87,20 +87,23 @@ public class MenuManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        // Reverse the active state every time F2 is pressed
+        // Every frame, check to see if F8 is pressed. If F8 is pressed, execute the function within this statement
         if (Input.GetKeyDown(KeyCode.F8))
         {
-            optionsMenu.SetActive(!cursorShow);
-            cursorShow = !cursorShow;
-
+            // Checks the current active state of the optionsMenu GameObject.
+            // If it is active, it gets deactivated, the mouse is hidden and also locked.
+            // If it is inactive, it gets activated, and the mouse is unhidded and unlocked.
             if (optionsMenu.activeSelf)
             {
-                Cursor.visible = true;
-                Cursor.lockState = CursorLockMode.None;
+                optionsMenu.SetActive(false);
+                Cursor.visible = false;
+                Cursor.lockState = CursorLockMode.Locked;
             }
             else
             {
-                Cursor.visible = false;
+                optionsMenu.SetActive(true);
+                Cursor.visible = true;
+                Cursor.lockState = CursorLockMode.None;
             }
         }
     }
