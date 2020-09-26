@@ -47,3 +47,4 @@ Click the `Browse` button, and navigate to your SXL install folder. Then go to `
 ![image](https://user-images.githubusercontent.com/65366947/94350083-81f0b280-ffff-11ea-82b1-b9b9022c5b4d.png)
 > You can also reference the DLLs directly from where your Unity is installed as well, but I find it best to reference the exact same files that SXL is referencing. This can help in case the game updates what engine version it uses.
 
+For this simple script, all we need to reference is `UnityEngine.dll` and `UnityEngine.CoreModule.dll`. It is likely that with more complex scripts, you will need to reference other Unity API. Please refer to the [Unity Manual](https://docs.unity3d.com/Packages/com.unity.render-pipelines.core@7.3/api/index.html) for more API information.
