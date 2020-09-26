@@ -117,3 +117,26 @@ public class MenuManager : MonoBehaviour
 ```
 > This is not a C# or coding in Unity lesson. To learn more about writing more complex scripts for your maps, google it
 
+Now that our code is written, press `Ctrl + Shift + S` to save all in the project. Then swap the build mode from `Debug` to `Release`
+
+![image](https://user-images.githubusercontent.com/65366947/94350624-c92d7200-0004-11eb-8a7b-bc9806347435.png)
+
+Next, go to the `Build` dropdown menu, and select `Build Solution` (or press `F6`.) This will take a moment, and upon completion should say `Build Succeeded` at the bottom of the window.
+
+## Applying the Script in Unity
+
+After building our script out in VS, we can now go back to Unity and put this into action. In Unity, your scripts are now built out into a DLL file. We can click the arrow button on the right of the icon to expand it and see all the classes compiled into the DLL.
+
+![image](https://user-images.githubusercontent.com/65366947/94350654-2f19f980-0005-11eb-82c1-2f733489dffa.png) 
+
+Create a new `Empty` in the hierarchy, this will act as our master object hosting our map scripts. Then simply drag and drop the class from the expanded DLL file into the components field of the master objects inspector.
+
+![image](https://user-images.githubusercontent.com/65366947/94350676-6d171d80-0005-11eb-9cd5-f111a4ac1665.png)
+
+Now we can add our `Button` (the object to be toggled on/off with F8) to the `Options Menu` public field. 
+
+![image](https://user-images.githubusercontent.com/65366947/94350695-9c2d8f00-0005-11eb-8585-f702de108a2b.png)
+
+Once this has all been set up, we can actually test our script quickly in the editor before going to SXL. Simply enter play mode and press F8 to toggle the button on and off!
+
+![image](https://user-images.githubusercontent.com/65366947/94350710-bcf5e480-0005-11eb-8533-0a909b81133a.png)
