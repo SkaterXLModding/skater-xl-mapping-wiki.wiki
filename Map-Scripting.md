@@ -52,9 +52,13 @@ For this simple script, all we need to reference is `UnityEngine.dll`, `UnityEng
 ![image](https://user-images.githubusercontent.com/65366947/94350204-dfd1ca00-0000-11eb-9dc0-b3e0a5156048.png)
 > It is generally bad practice, and bloats our project, to go through referencing everything in sight. We recommend only referencing what is needed
 
-Next we can set up our build settings to build straight to the Unity project when we are ready. In the top bar open the `Project` dropdown, then at the bottom select `[ProjectName] Properties`. In the `Build` tab, change the `Configuration` to `Release`. Then set the `Output Path` to the desired location in your Unity project.
+Next we can set up our build settings to build straight to the Unity project when we are ready. In the top bar open the `Project` dropdown, then at the bottom select `[ProjectName] Properties`. Press `Ctrl + S` when done adjusting these settings to save changes to the project properties.
 
 ![image](https://user-images.githubusercontent.com/65366947/94350282-9f268080-0001-11eb-912b-700040352154.png)
+
+In the `Build` tab, change the `Configuration` to `Release`. Then set the `Output Path` to the desired location in your Unity project.
+
+![image](https://user-images.githubusercontent.com/65366947/94350338-3390e300-0002-11eb-9af1-e6de4f46a11e.png)
 
 ## Creating a Basic Script
 
@@ -63,3 +67,43 @@ Our script is going to be called `MenuManager`, so lets go ahead and rename the 
 ![image](https://user-images.githubusercontent.com/65366947/94350249-51aa1380-0001-11eb-8c78-fb701ad31d5f.png)
 > You can create a new class (or script to be compiled into our DLL by going to `Project > Add Class`
 
+### The Script
+
+```cs
+using UnityEngine;
+
+public class MenuManager : MonoBehaviour
+{
+    public GameObject optionsMenu;
+    bool cursorShow = false;
+
+    // At step zero, disable the optionsMenu and hide the mouse cursor
+    private void Awake()
+    {
+        optionsMenu.SetActive(false);
+        Cursor.visible = (false);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        // Reverse the active state every time F2 is pressed
+        if (Input.GetKeyDown(KeyCode.F8))
+        {
+            optionsMenu.SetActive(!cursorShow);
+            cursorShow = !cursorShow;
+
+            if (optionsMenu.activeSelf)
+            {
+                Cursor.visible = true;
+                Cursor.lockState = CursorLockMode.None;
+            }
+            else
+            {
+                Cursor.visible = false;
+            }
+        }
+
+    }
+}
+```
