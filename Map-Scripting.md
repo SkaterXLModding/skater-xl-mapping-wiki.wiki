@@ -29,11 +29,12 @@ Once VS is installed, create a new project
 
 ![image](https://user-images.githubusercontent.com/65366947/94349836-3c32ea80-fffd-11ea-985c-a40113fcb7ee.png)
 
-We want to create a `Class Library (.NET Standard)` in C#
+We want to create a `Class Library (.NET Framework)` in C# 
 
-![image](https://user-images.githubusercontent.com/65366947/94349866-9d5abe00-fffd-11ea-9a15-7088213b78dc.png)
+![image](https://user-images.githubusercontent.com/65366947/94349985-b57f0d00-fffe-11ea-93b4-c19f06c2d326.png)
+> DO NOT use `Class Library (.NET Standard)`
 
 You can name your project anything you'd like, although something at least similar to your map is wise. You can save this to anywhere on your computer.
 
-![image](https://user-images.githubusercontent.com/65366947/94349907-ff1b2800-fffd-11ea-9838-eb7be4696c9b.png)
+![image](https://user-images.githubusercontent.com/65366947/94350002-da738000-fffe-11ea-8477-310cc4146839.png)
 
