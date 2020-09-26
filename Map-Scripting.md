@@ -15,8 +15,12 @@ This guide will cover the introduction of setting up scripts on your Skater XL m
 
 ## Getting Started
 
+To set up any scripts for mapping, we need to install Visual Studio, which can [be found here.](https://visualstudio.microsoft.com/) Go through the installation process as you would normally for any program. When prompted with the screen asking what packages to install, select `.Net desktop development` (and check `Game Development with Unity` too, because why not.)
+
+![image](https://user-images.githubusercontent.com/65366947/94349637-4227cc00-fffb-11ea-9cfd-005e567faf82.png) 
+
+
 For this example, we will be making a script that opens and closes a UI menu. Even a script as simple as this can allow us to do very powerful things, as utilizing Unity's UI system alone opens up a large amount of possibilities. As you can see in the example below, I've started off by just creating a button. We will use a script to toggle this button on and off. (This is not a guide on using Unity's UI system, please refer to [official Unity documentation](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html) or other online tutorials for this information.)
 
-![image](https://user-images.githubusercontent.com/65366947/94349550-3091f480-fffa-11ea-826f-6e644dd8a49b.png)
-
+![image](https://user-images.githubusercontent.com/65366947/94349550-3091f480-fffa-11ea-826f-6e644dd8a49b.png)--
 
