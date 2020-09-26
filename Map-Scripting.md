@@ -38,3 +38,12 @@ You can name your project anything you'd like, although something at least simil
 
 ![image](https://user-images.githubusercontent.com/65366947/94350002-da738000-fffe-11ea-8477-310cc4146839.png)
 
+Before writing any code, it's important to set up the references we need. This is how we can tell VS what code from Unity's engine we will be using. Expand the `References` dropdown on the right side of the screen, right click, and select `Add Reference`. 
+
+![image](https://user-images.githubusercontent.com/65366947/94350030-173f7700-ffff-11ea-8623-b14ab6388cc4.png)
+
+Click the `Browse` button, and navigate to your SXL install folder. Then go to `Skater XL > SkaterXL_Data > Managed`, this is where we will find the Unity engine DLLs that we will want to reference.
+
+![image](https://user-images.githubusercontent.com/65366947/94350083-81f0b280-ffff-11ea-82b1-b9b9022c5b4d.png)
+> You can also reference the DLLs directly from where your Unity is installed as well, but I find it best to reference the exact same files that SXL is referencing. This can help in case the game updates what engine version it uses.
+
