@@ -19,6 +19,11 @@ To set up any scripts for mapping, we need to install Visual Studio, which can [
 
 ![image](https://user-images.githubusercontent.com/65366947/94349637-4227cc00-fffb-11ea-9cfd-005e567faf82.png) 
 
+Once installed, go ahead and create a new project in VS
+
+![image](https://user-images.githubusercontent.com/65366947/94349836-3c32ea80-fffd-11ea-985c-a40113fcb7ee.png)
+
+## Creating a basic script
 
 For this example, we will be making a script that opens and closes a UI menu. Even a script as simple as this can allow us to do very powerful things, as utilizing Unity's UI system alone opens up a large amount of possibilities. As you can see in the example below, I've started off by just creating a button. We will use a script to toggle this button on and off. (This is not a guide on using Unity's UI system, please refer to [official Unity documentation](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html) or other online tutorials for this information.)
 
