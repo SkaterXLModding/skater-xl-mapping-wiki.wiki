@@ -52,6 +52,12 @@ For this simple script, all we need to reference is `UnityEngine.dll`, `UnityEng
 ![image](https://user-images.githubusercontent.com/65366947/94350204-dfd1ca00-0000-11eb-9dc0-b3e0a5156048.png)
 > It is generally bad practice, and bloats our project, to go through referencing everything in sight. We recommend only referencing what is needed
 
+Be sure to go to the references you add, and select the `Copy Local` dropdown, and set this value to `False` to prevent VS from copying these DLL files over to the build path.
+
+![image](https://user-images.githubusercontent.com/65366947/94350576-41476800-0004-11eb-963a-2a5f159efd0a.png)
+> It's very annoying when you forget to do this...not that I've ever accidentally built all of the Unity DLLs back to Unity...
+
+
 Next we can set up our build settings to build straight to the Unity project when we are ready. In the top bar open the `Project` dropdown, then at the bottom select `[ProjectName] Properties`. Press `Ctrl + S` when done adjusting these settings to save changes to the project properties.
 
 ![image](https://user-images.githubusercontent.com/65366947/94350282-9f268080-0001-11eb-912b-700040352154.png)
