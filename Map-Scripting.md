@@ -4,6 +4,14 @@
 
   - [Getting Started](#getting-started)
 
+  - [Setting Up the VS Project](#setting-up-the-vs-project)
+
+  - [Creating a Basic Script](#creating-a-basic-script)
+    
+    -[The Script](#the-script)
+
+  - [Applying the Script in Unity](#applying-the-script-in-unity)
+
 - [Related Wiki Pages](#related-wiki-pages)
 
 - [External Information Sources](#external-information-sources)
@@ -140,3 +148,7 @@ Now we can add our `Button` (the object to be toggled on/off with F8) to the `Op
 Once this has all been set up, we can actually test our script quickly in the editor before going to SXL. Simply enter play mode and press F8 to toggle the button on and off!
 
 ![image](https://user-images.githubusercontent.com/65366947/94350710-bcf5e480-0005-11eb-8533-0a909b81133a.png)
+
+## Sharing and SXL
+
+Once you have set all this up, getting it into game is simply a matter of copying our map file and the DLL to our Maps folder. The only caveat being that **the DLL must have the exact same name as the map file**. As long as one of the above mentioned mods is installed, the game will load up the appropriate DLL for the map, and allow the scripts to function in game.
