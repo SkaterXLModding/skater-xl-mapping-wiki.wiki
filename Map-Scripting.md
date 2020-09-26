@@ -15,17 +15,25 @@ This guide will cover the introduction of setting up scripts on your Skater XL m
 
 ## Getting Started
 
+For this example, we will be making a script that opens and closes a UI menu. Even a script as simple as this can allow us to do very powerful things, as utilizing Unity's UI system alone opens up a large amount of possibilities. As you can see in the example below, I've started off by just creating a button. We will use a script to toggle this button on and off. (This is not a guide on using Unity's UI system, please refer to [official Unity documentation](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html) or other online tutorials for this information.)
+
+![image](https://user-images.githubusercontent.com/65366947/94349550-3091f480-fffa-11ea-826f-6e644dd8a49b.png)
+
 To set up any scripts for mapping, we need to install Visual Studio, which can [be found here.](https://visualstudio.microsoft.com/) Go through the installation process as you would normally for any program. When prompted with the screen asking what packages to install, select `.Net desktop development` (and check `Game Development with Unity` too, because why not.)
 
 ![image](https://user-images.githubusercontent.com/65366947/94349637-4227cc00-fffb-11ea-9cfd-005e567faf82.png) 
 
-Once installed, go ahead and create a new project in VS
+## Creating a basic script
+
+Once VS is installed, create a new project
 
 ![image](https://user-images.githubusercontent.com/65366947/94349836-3c32ea80-fffd-11ea-985c-a40113fcb7ee.png)
 
-## Creating a basic script
+We want to create a `Class Library (.NET Standard)` in C#
 
-For this example, we will be making a script that opens and closes a UI menu. Even a script as simple as this can allow us to do very powerful things, as utilizing Unity's UI system alone opens up a large amount of possibilities. As you can see in the example below, I've started off by just creating a button. We will use a script to toggle this button on and off. (This is not a guide on using Unity's UI system, please refer to [official Unity documentation](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/index.html) or other online tutorials for this information.)
+![image](https://user-images.githubusercontent.com/65366947/94349866-9d5abe00-fffd-11ea-9a15-7088213b78dc.png)
 
-![image](https://user-images.githubusercontent.com/65366947/94349550-3091f480-fffa-11ea-826f-6e644dd8a49b.png)--
+You can name your project anything you'd like, although something at least similar to your map is wise. You can save this to anywhere on your computer.
+
+![image](https://user-images.githubusercontent.com/65366947/94349907-ff1b2800-fffd-11ea-9838-eb7be4696c9b.png)
 
